@@ -626,6 +626,37 @@ class GuidedAnswerTests(unittest.TestCase):
                 self.assertEqual(ws.receive_text(), body["response"])
                 self.assertEqual(ws.receive_text(), "[DONE]")
 
+    def test_mybharat_uses_the_same_faq_for_misspelled_questions(self):
+        cases = [
+            ("What is Nasha Mukt Yuva?", "Waht is Nasha Mkut Yuva?"),
+            ("What is Experiential Learning?", "What is EXPERIENITAL LEARNNG?"),
+            ("How do I register on MY Bharat?", "How do I registar on Mybahrat?"),
+            ("Can I create multiple referral codes for my account?",
+             "Can I crate mutiple refferal codes for my acount?"),
+            ("What happens after a mentee sends a connection request?",
+             "What happens after a mnetee sends a conection requset?"),
+            ("What types of events can I volunteer for?", "What types of evnts can I voluntear for?"),
+        ]
+        with patch.dict(main.CONFIG, {"embedding_backend": "tfidf-preview", "enable_digilocker": False}), TestClient(main.app) as client:
+            def ask(question):
+                return client.post("/chat", json={"text": question, "source": "mybharat"}).raise_for_status().json()
+
+            for clean, misspelled in cases:
+                with self.subTest(question=misspelled):
+                    expected = ask(clean)
+                    actual = ask(misspelled)
+                    self.assertEqual(expected["mode"], "stored_answer")
+                    self.assertEqual(actual["mode"], "stored_answer")
+                    self.assertEqual(actual["response"], expected["response"])
+                    self.assertEqual(actual["sources"], expected["sources"])
+            for question in (
+                "Can I crate mutiple refferal codes for other accounts?",
+                "Can I crate mutiple refferal codes for my account without logging in?",
+                "Can I crate exactly two refferal codes for my account?",
+            ):
+                with self.subTest(question=question):
+                    self.assertEqual(ask(question)["mode"], "guidance")
+
     def test_guided_format_escapes_html_and_limits_inline_links(self):
         content = "1. **<img src=x>** [link](https://evil.test/)"
         self.assertEqual(
@@ -824,6 +855,17 @@ class RoutingTests(unittest.TestCase):
         crossed = self.ask("How do I registar on MY Bahrat?", "digilocker")
         self.assertIn("This chat is set to DigiLocker", crossed["response"])
         self.assertEqual(crossed["context"], [])
+
+    def test_spelling_match_rejects_ambiguous_faqs_and_identifiers(self):
+        template = self.web[0]
+        records = [
+            {**template, "id": "w3", "prompt": "What does the mentor check?", "completion": "Mentor answer."},
+            {**template, "id": "w4", "prompt": "What does the mentee check?", "completion": "Mentee answer."},
+        ]
+        store = KnowledgeStore(records, main.encoder)
+        self.assertIsNone(store.match_faq("What does the menter check?"))
+        self.assertIsNone(store.match_faq("What does the mentor42 check?"))
+        self.assertEqual(store.match_faq("What does the metnor check?")["id"], "w3")
 
     def test_spelling_normalizer_leaves_unknown_subjects_and_identifiers_alone(self):
         self.assertEqual(

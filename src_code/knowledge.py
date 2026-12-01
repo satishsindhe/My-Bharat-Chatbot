@@ -28,7 +28,10 @@ SPELLING_TERMS = (
     "account", "answer", "answers", "helpdesk", "helpline", "ticket",
 )
 CANONICAL_SPELLINGS = {term.casefold(): term for term in SPELLING_TERMS}
-KNOWN_TYPOS = {"vbydl": "VBYLD", "didnt": "did not"}
+KNOWN_TYPOS = {
+    "vbydl": "VBYLD", "didnt": "did not", "quzi": "quiz", "qiuz": "quiz",
+    "refferal": "referral", "mybahrat": "MY Bharat",
+}
 SPELLING_TOKENS = re.compile(r"https?://\S+|\w+(?:[./@-]\w+)*", re.I)
 DIGILOCKER_FAQ_ALIASES = {
     "1": ["What is DigiLocker?"],
@@ -391,7 +394,15 @@ class KnowledgeStore:
                     if len({row["completion"] for row in matches}) == 1:
                         return {**matches[0], "score": 1.0, "exact_match": exact}
                     return None
-        if not allow_semantic or not questions or self.faq_vectors is None:
+        if not allow_semantic or not questions:
+            return None
+        for question in dict.fromkeys(filter(None, reversed(questions))):
+            matches = self._spelling_candidates(question, indexes)
+            if matches:
+                if len(matches) == 1:
+                    return {**matches[0], "score": 1.0, "exact_match": False, "match_type": "spelling"}
+                return None
+        if self.faq_vectors is None:
             return None
         match = self.match_semantic_faq(questions[-1])
         # Only a rewritten question can be compared by meaning. Appended chat context
@@ -401,6 +412,39 @@ class KnowledgeStore:
             if match:
                 match["contextual_match"] = True
         return match
+
+    def _spelling_candidates(self, question, indexes):
+        if faq_scope(question) is None:
+            return []
+        best_count = 3
+        matched_answers = {}
+        for index, normalize, _ in indexes:
+            words = normalize(question).split()
+            # Keep recognized words, numeric limits, punctuation, and identifiers intact.
+            editable = {
+                word for word in words
+                if len(word) >= 4 and word.isascii() and word.isalpha()
+                and word not in self.question_words and word not in ENGLISH_STOP_WORDS
+            }
+            if len(words) < 3 or not editable:
+                continue
+            for wording, records in index.items():
+                candidate = wording.split()
+                if len(candidate) != len(words):
+                    continue
+                differences = [(word, expected) for word, expected in zip(words, candidate) if word != expected]
+                count = len(differences)
+                if not 0 < count <= best_count or not all(
+                    word in editable and expected.isalpha() and one_edit_apart(word, expected)
+                    for word, expected in differences
+                ):
+                    continue
+                if count < best_count:
+                    best_count = count
+                    matched_answers.clear()
+                for record in records:
+                    matched_answers.setdefault(record["completion"], record)
+        return list(matched_answers.values())
 
     def match_semantic_faq(self, question):
         scope = faq_scope(question)
