@@ -1,0 +1,47 @@
+# Virtual Environment
+Scripts/
+Lib/
+Include/
+share/
+pyvenv.cfg
+.venv/
+venv/
+env/
+
+# Model files (large binary files)
+.hf-cache/
+model/*.gguf
+model/all-MiniLM-L6-v2/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Logs
+logs/
+*.log
+chatbot_logs.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/

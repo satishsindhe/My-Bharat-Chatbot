@@ -1,0 +1,31 @@
+FROM python:3.10-slim AS builder
+
+WORKDIR /app
+COPY requirements.txt .
+
+# Install build tools for llama-cpp-python
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    build-essential \
+    cmake \
+    && rm -rf /var/lib/apt/lists/*
+
+# Build wheels (with dependencies)
+RUN pip install --upgrade pip && \
+    pip wheel --no-cache-dir --wheel-dir /app/wheels -r requirements.txt && \
+    pip wheel --no-cache-dir --wheel-dir /app/wheels uvicorn[standard]
+
+# Download Phi-3 quantized model and embedding model from Hugging Face
+RUN pip install huggingface-hub sentence-transformers && \
+    mkdir -p /app/model/all-MiniLM-L6-v2 && \
+    python -c "from huggingface_hub import hf_hub_download; hf_hub_download(repo_id='microsoft/Phi-3-mini-4k-instruct-gguf', filename='Phi-3-mini-4k-instruct-q4.gguf', local_dir='/app/model')" && \
+    python -c "from sentence_transformers import SentenceTransformer; m = SentenceTransformer('all-MiniLM-L6-v2'); m.save('/app/model/all-MiniLM-L6-v2')"
+
+# Final base image with models and wheels ready
+FROM python:3.10-slim
+
+WORKDIR /app
+
+# Copy wheels and models from builder
+COPY --from=builder /app/wheels /wheels
+COPY --from=builder /app/model /app/model
+COPY --from=builder /app/requirements.txt .

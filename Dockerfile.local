@@ -1,0 +1,43 @@
+﻿# Use base image with pre-built wheels and models
+ARG BASE_IMAGE=digi-chatbot-base:latest
+FROM ${BASE_IMAGE}
+
+WORKDIR /app
+
+# Install runtime dependencies and build tools for llama-cpp-python
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    curl \
+    supervisor \
+    nginx \
+    nginx-extras \
+    build-essential \
+    cmake \
+    && rm -rf /var/lib/apt/lists/* && \
+    useradd -m -u 1000 appuser
+
+# Install Python dependencies from pre-built wheels
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir --no-index --find-links=/wheels -r requirements.txt && \
+    pip install --no-cache-dir --no-index --find-links=/wheels uvicorn[standard] && \
+    rm -rf /wheels
+
+# Copy application code with proper ownership
+COPY --chown=appuser:appuser . /app
+
+# Copy supervisord configuration
+COPY dockerconfig/supervisord.conf /etc/supervisor/conf.d/supervisord.conf
+
+# Copy nginx configuration
+COPY dockerconfig/nginx.conf /etc/nginx/nginx.conf
+COPY dockerconfig/custom_error.html /usr/share/nginx/html/custom_error.html
+
+# Create directories with proper permissions
+RUN mkdir -p /app/data /app/model /var/log/supervisor /var/run/supervisor /var/log/nginx /var/lib/nginx && \
+    chown -R appuser:appuser /app/data /app/model /var/log/supervisor /var/run/supervisor && \
+    chown -R root:root /var/log/nginx /var/lib/nginx
+
+# Expose nginx port
+EXPOSE 80
+
+# Development command - runs with supervisord for managing uvicorn
+CMD ["/usr/bin/supervisord", "-c", "/etc/supervisor/conf.d/supervisord.conf"]

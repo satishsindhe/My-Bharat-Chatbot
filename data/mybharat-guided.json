@@ -1,0 +1,3450 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "id": "mybharat:guided:overview",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is MY Bharat?",
+      "aliases": [
+        "What is MY Bharat Portal?",
+        "What is the MY Bharat portal?",
+        "What is Mera Yuva Bharat?",
+        "Tell me about MY Bharat"
+      ],
+      "completion": "**MY Bharat**, short for **Mera Yuva Bharat**, is a Government of India initiative for youth development and participation in nation-building. Its portal helps young people find volunteering, experiential learning, internships, quizzes and leadership opportunities.",
+      "title": "MY Bharat — Portal overview",
+      "url": "https://mybharat.gov.in/"
+    },
+    {
+      "id": "mybharat:guided:benefits",
+      "source": "mybharat",
+      "kind": "faq",
+      "topic": "MY Bharat",
+      "prompt": "What are the benefits of MY Bharat?",
+      "aliases": [
+        "How is MY Bharat useful?",
+        "How is MY Bharat useful for youth?",
+        "How does MY Bharat help young people?",
+        "How does MY Bharat benefit youth?",
+        "What are the benefits of the MY Bharat portal?",
+        "What do people get out of using MY Bharat?",
+        "What are the benefits of joining MY Bharat?"
+      ],
+      "completion": "MY Bharat helps young people find volunteering and experiential learning opportunities, build practical and leadership skills, connect with peers, and access mentorship. Young people can use these opportunities to gain experience while contributing to their communities.",
+      "title": "MY Bharat — Benefits for youth",
+      "url": "https://mybharat.gov.in/"
+    },
+    {
+      "id": "mybharat:guided:registration",
+      "source": "mybharat",
+      "kind": "faq",
+      "topic": "MY Bharat",
+      "prompt": "How do I register on MY Bharat?",
+      "aliases": [
+        "How can a new user register on the MY Bharat portal?",
+        "How do I register as a new user on MY Bharat?",
+        "What are the steps to register on MY Bharat?",
+        "How can I register on MY Bharat Platform?",
+        "How can I register on MY Bharat?",
+        "How do I sign up for MY Bharat?",
+        "How do I create an account on MY Bharat?",
+        "Where do I start the registration process as a new user?",
+        "How can I get started as a youth member of MY Bharat?",
+        "How do I join MY Bharat as a youth member?",
+        "How can a young person sign up for MY Bharat?"
+      ],
+      "completion": "1. Visit [mybharat.gov.in](https://mybharat.gov.in/) and select **Register Now**.\n2. Enter your mobile number or email address.\n3. Select **Get OTP**, enter the 6-digit OTP and verify it.\n4. Enter your full name, date of birth, gender and caste.\n5. Fill in your state, district, urban or rural area type, local body and PIN code.\n6. Enter your Youth Type and highest qualification. Add your sports talent if applicable.\n7. Accept the Terms and Conditions and select **Submit**.\n8. Once registration is complete, your profile is created. You can find your unique MY Bharat ID on the left side of your profile page.",
+      "title": "MY Bharat Youth Registration",
+      "url": "https://mybharat.gov.in/yuva_register"
+    },
+    {
+      "id": "mybharat:guided:registration-otp",
+      "source": "mybharat",
+      "kind": "faq",
+      "topic": "MY Bharat registration",
+      "prompt": "What should I do if I don't receive the OTP during MY Bharat registration?",
+      "aliases": [
+        "I did not receive the OTP for registration",
+        "My registration OTP did not arrive",
+        "How do I resend the OTP when registering on MY Bharat?",
+        "My signup code never came through. What should I do?",
+        "I haven't received the verification code for MY Bharat registration. What can I do?",
+        "What should I do if the registration code has not arrived?"
+      ],
+      "completion": "Check that the mobile number or email address you entered is correct. If the registration screen shows **Resend OTP**, use it to request another code. If the code still doesn’t arrive, contact [MY Bharat Support](https://mybharat.gov.in/pages/support) and tell them you’re having trouble receiving the registration OTP.",
+      "title": "MY Bharat FAQs",
+      "section": "Registration and mobile app help",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {"title": "MY Bharat Support", "url": "https://mybharat.gov.in/pages/support"}
+      ]
+    },
+    {
+      "id": "mybharat:guided:youth-type",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is Youth Type during registration, and which category do I choose if I am not affiliated with NSS, NCC or BSG?",
+      "aliases": [
+        "What is Youth Type during registration?",
+        "What is Youth Type during registration? What should I select if I do not belong to NSS, NCC or BSG?",
+        "What is “Youth Type” while doing registration on the MY Bharat Portal?",
+        "What is \"Youth Type\" while doing registration on the MY Bharat Portal?",
+        "What should I choose for Youth Type if I am not in NSS, NCC or BSG?",
+        "What do I select if I am not affiliated with NSS or NCC?",
+        "Which Youth Type should I select if I don't belong to any youth organisation?"
+      ],
+      "completion": "**Youth Type** is the field that identifies your affiliation with a recognised youth organisation. The registration options include NSS, NCC, BSG, MY Bharat and Others.\n\nChoose the category that matches your affiliation. If none of the listed categories applies to you, select **Others**.",
+      "title": "MY Bharat FAQs",
+      "section": "Youth Type and registration",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:mobile-password-login",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How can I log in to the MY Bharat mobile app using a password instead of OTP?",
+      "aliases": [
+        "How to login to the MY Bharat Mobile App?",
+        "How do I sign in to the MY Bharat app with my password?",
+        "How do I log in to the MY Bharat app without OTP?",
+        "Can I use a password instead of an OTP in the MY Bharat app?"
+      ],
+      "completion": "1. Open the MY Bharat mobile app and select **Login**.\n2. Enter the mobile number or email address registered with your account.\n3. Select **Login with Password**.\n4. Enter your password, tick the **Terms of Use** checkbox and proceed.\n\nYou can set your password from your MY Bharat Profile Page.",
+      "title": "MY Bharat FAQs",
+      "section": "MY Bharat Mobile App",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:vbyld-2027",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is VBYLD 2027?",
+      "aliases": [
+        "What is VBYLD 2027, and what is its objective?",
+        "What is the objective of VBYLD 2027?",
+        "What is VBYLD-2027?",
+        "What does VBYLD 2027 stand for?",
+        "What is the Viksit Bharat Young Leaders Dialogue 2027?",
+        "Tell me about VBYLD 2027"
+      ],
+      "completion": "VBYLD 2027 stands for **Viksit Bharat Young Leaders Dialogue 2027**. It is a National Youth Festival initiative that gives young people a platform to showcase their talents, share ideas and contribute to **Viksit Bharat @2047**.\n\nThe Ministry announced six tracks and a National Dialogue in **New Delhi from 10 to 12 January 2027**. Check the final official notification for any changes to the programme.",
+      "followups": {
+        "what is the selection process for the next/final round": "How does the VBYLD 2027 Viksit Bharat Challenge Track selection process work from quiz to national round?",
+        "how many candidates will be selected from each district, state or ut": "How many candidates will be selected from each district, State or UT for VBYLD 2027?",
+        "can a person outside the prescribed age group attempt the quiz": "Can someone outside the age range advance from the VBYLD 2027 quiz?",
+        "how many questions are there and how much time is given": "How many questions were there in the VBYLD 2027 quiz and how much time was given?",
+        "how many attempts are allowed": "How many attempts are allowed for the VBYLD 2027 quiz?",
+        "what subjects should a participant prepare - gk, current affairs, mathematics or other topics": "What subjects should I prepare for the VBYLD 2027 quiz?",
+        "is there a passing score or minimum qualifying mark": "Is there a passing score or minimum qualifying mark for the VBYLD 2027 quiz?",
+        "will participants receive a certificate": "Will participants receive a certificate for the VBYLD 2027 quiz?",
+        "will winners receive prize money or any cash reward": "Will VBYLD 2027 winners receive prize money or any cash reward?",
+        "what rewards or benefits will selected youth receive": "What rewards or benefits will selected youth receive in VBYLD 2027?",
+        "how will i know whether i have been shortlisted": "How will I know whether I have been shortlisted for VBYLD 2027?",
+        "where can i check the results": "Where can I check the VBYLD 2027 results?",
+        "my name is missing or incorrect in the result/participant list. what should i do": "My name is missing or incorrect in the VBYLD 2027 result list. What should I do?",
+        "can i change my answer after final submission": "Can I change my answer after final submission of the VBYLD 2027 quiz?",
+        "can i view my submitted answers after completing the quiz": "Can I view my submitted answers after completing the VBYLD 2027 quiz?",
+        "can my bharat change the quiz dates, terms, selection criteria or other conditions": "Can MY Bharat change the VBYLD quiz dates, terms, selection criteria or other conditions?",
+        "are my bharat employees or persons connected with the quiz eligible to win": "Are MY Bharat employees or people connected with the VBYLD 2027 quiz eligible to win?",
+        "how many participants from the quiz are expected to move to the essay round": "How many participants from the VBYLD 2027 quiz moved to the Essay Round?",
+        "what is required in the essay round": "What is required in the VBYLD 2027 Essay Round?",
+        "what happens in the district championship/ppt round": "What happens in the VBYLD 2027 District Championship or PPT round?",
+        "the quiz link does not open. what should the user do": "The VBYLD 2027 quiz link does not open. What should I do?",
+        "the quiz page opens but the questions are blank": "Why are the questions blank on my VBYLD 2027 quiz page?",
+        "only one question was answered, but the entire quiz got submitted automatically": "The VBYLD 2027 quiz auto-submitted after I answered only one question. What should I do?",
+        "the quiz was submitted before all questions were completed": "My VBYLD 2027 quiz was submitted before I finished. What should I do?",
+        "the submit button is not visible": "I cannot see the Submit button on the VBYLD 2027 quiz. What should I do?",
+        "the submit button is visible but not clickable": "The Submit button in the VBYLD 2027 quiz is visible but does not work. What should I do?",
+        "the timer is running but the quiz page is frozen or not responding": "The VBYLD 2027 quiz page froze while the timer was running. What should I do?",
+        "the user was logged out while attempting the quiz": "I was logged out during the VBYLD 2027 quiz. What should I do?",
+        "the user completed the quiz but completion status is not displayed": "I completed the VBYLD 2027 quiz, but my completion status is missing. What should I do?",
+        "the quiz was attempted but it is not showing in my quiz": "Why is my VBYLD 2027 quiz attempt missing from My Quiz?",
+        "the user submitted the quiz but did not receive a certificate": "I submitted the VBYLD 2027 quiz but did not receive my certificate. What should I do?",
+        "the certificate has the wrong name or incorrect profile details": "My VBYLD 2027 quiz certificate has the wrong name. What should I do?",
+        "the user cannot select the desired quiz language": "I cannot select my language in the VBYLD 2027 quiz. What should I do?",
+        "the answer overview/preview is not available after submission": "Why is the answer overview missing after I submitted the VBYLD 2027 quiz?",
+        "the user sees an incorrect score or believes the score was calculated wrongly": "I think my VBYLD 2027 quiz score is incorrect. What should I do?",
+        "the user selected an answer but the selection was not saved when moving to the next question": "My answer was not saved when I moved to the next VBYLD 2027 quiz question. What should I do?",
+        "the user is unable to start the quiz even though it is within the announced period": "I could not start the VBYLD 2027 quiz during the announced period. What should I do?",
+        "the user receives an \"attempt already used\" message but says they never completed the quiz": "My VBYLD 2027 quiz says attempt already used, but I never finished. What should I do?",
+        "the user reports that a quiz question, answer option, or stated correct answer appears to be wrong. what should the helpdesk do": "How do I report a question or answer option that appears wrong in the VBYLD 2027 quiz?"
+      },
+      "title": "Viksit Bharat Young Leaders Dialogue 2027",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {"title": "Ministry of Youth Affairs and Sports — VBYLD 2027 launch", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2301197&lang=2&reg=48"}
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-quiz-eligibility",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Who is eligible to participate in the VBYLD 2027 Quiz?",
+      "aliases": [
+        "What is the age limit for the VBYLD 2027 quiz?",
+        "Who could take the Viksit Bharat Quiz 2027?",
+        "What is the VBYLD 2027 quiz eligibility?",
+        "Who can participate in the VBYLD 2027 quiz?",
+        "Who can take part in the VBYLD quiz?"
+      ],
+      "completion": "The **Viksit Bharat Quiz for VBYLD 2027** was open to young Indians aged **15–29 years as on 17 August 2026**. Participants using MY Bharat needed to register on the portal before taking the quiz.\n\nThe quiz round ran from **17 August to 30 September 2026** and has closed. Other VBYLD tracks may have different eligibility rules, so check the notice for the track you are interested in.",
+      "title": "MY Bharat — VBYLD 2027",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {"title": "Ministry of Youth Affairs and Sports — Quiz age and participation dates", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308147&lang=2&reg=48"}
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-challenge-selection",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How does the VBYLD 2027 Viksit Bharat Challenge Track selection process work from quiz to national round?",
+      "aliases": [
+        "What is the selection process for the Viksit Bharat Challenge Track?",
+        "Explain the complete selection process for the Viksit Bharat Challenge Track, including the proposed shortlisting numbers.",
+        "How are participants shortlisted for the VBYLD 2027 Challenge Track?",
+        "What are the five stages of the Viksit Bharat Challenge Track?",
+        "How do candidates move from quiz to national round in VBYLD?",
+        "How many candidates are shortlisted at each stage of VBYLD 2027?",
+        "What is the selection process for the next round of VBYLD 2027?",
+        "What is the selection process for the next or final round of VBYLD 2027?",
+        "VBYLD 2027: What is the selection process for the next/final round?"
+      ],
+      "completion": "The Viksit Bharat Challenge Track has five stages. The original August outline proposed advancing the **top 10% of quiz participants**, capped at **4 lakh**, and sending the **top two district presenters** to the State or UT round. Later official guidance reported different figures.\n\n1. **Online Quiz.** The quiz was the first qualifying stage. The Ministry reported that about **5.7 lakh** qualified participants advanced to the essay round.\n2. **Essay Challenge.** Qualified participants were asked to submit a **500-word** essay on their assigned regional theme.\n3. **District PPT Championship.** The revised concept note described selecting up to **50 essays per district** for presentations and advancing **six presenters** in two teams of three. A later MY Bharat update proposed varying the district shortlist based on the number of essays received. Check your district notice for the rules it is applying.\n4. **State or UT Round.** District teams present before a jury. Their performance is used to select the State or UT team for the national stage.\n5. **National Round.** Selected State or UT participants present at the National Dialogue in New Delhi.",
+      "title": "MY Bharat — Challenge Track district shortlisting update",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=VBYLD-Challenge-Track-2027-SMS&key=472234591472",
+      "related_sources": [
+        {"title": "Ministry of Youth Affairs and Sports — Original August selection outline", "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2301197&lang=2&reg=48"},
+        {"title": "Ministry of Youth Affairs and Sports — Quiz results and essay round", "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319695&lang=1&reg=3"},
+        {"title": "VBYLD 2027 — Revised concept note", "url": "https://sports.andamannicobar.gov.in/admin-pannel/whatsnew/20-REVISED%20CONCEPT%20NOTE%20of%20VBYLD2027.pdf"}
+      ]
+    },
+    {
+      "id": "mybharat:guided:registration-certificate",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How can I download my registration certificate?",
+      "aliases": [
+        "Can I download my Registration Certificate?",
+        "How do I download my registration certificate?",
+        "How can I download my MY Bharat registration certificate?",
+        "How do I download my MY Bharat registration certificate?",
+        "Where can I find my MY Bharat registration certificate?",
+        "How can I save my MY Bharat registration certificate?",
+        "I completed MY Bharat signup. Where can I get the registration certificate?",
+        "Where do I get the certificate for registering on MY Bharat?",
+        "Can I download the registration certificate from my MY Bharat profile?",
+        "Can I download my registration certificate from the MY Bharat Profile Page?"
+      ],
+      "completion": "After completing registration, your certificate is available on your **MY Bharat Profile Page**. Log in to your profile and select the certificate to view and download it.",
+      "title": "MY Bharat FAQs",
+      "section": "Registration Process on MY Bharat Portal",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:experiential-learning",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is Experiential Learning?",
+      "aliases": [
+        "What are the benefits of Experiential Learning?",
+        "What is ELP?",
+        "What is Experiential Learning on MY Bharat?",
+        "What is an Experiential Learning Program (ELP) on MY Bharat?",
+        "What does Experiential Learning mean?"
+      ],
+      "completion": "Experiential Learning means **learning by doing**. MY Bharat programmes give young people hands-on, real-world experience to build practical skills, gain experience and contribute to society. They also help connect theoretical knowledge with practical application.",
+      "title": "MY Bharat FAQs",
+      "section": "Experiential Learning",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {"title": "Youth in India", "url": "https://mybharat.gov.in/"}
+      ]
+    },
+    {
+      "id": "mybharat:guided:nasha-mukt-yuva",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is Nasha Mukt Yuva?",
+      "topic": "Nasha Mukt Yuva",
+      "aliases": [
+        "What is Nasha Mukt Yuva for Viksit Bharat?",
+        "What is the Nasha Mukt Yuva campaign?",
+        "What is the aim of the Nasha Mukt Yuva campaign?",
+        "Tell me about Nasha Mukt Yuva",
+        "Tell me about Nasha Mukt Yuva for Viksit Bharat"
+      ],
+      "completion": "Nasha Mukt Yuva is a MY Bharat initiative that helps young people understand the harms of substance use and addiction, encourages healthy lifestyles, and invites them to help build a drug-free India. It includes fitness, yoga, meditation, and awareness activities for young people.",
+      "title": "MY Bharat — Nasha Mukt Yuva for Viksit Bharat",
+      "url": "https://mybharat.gov.in/nasha-mukt",
+      "related_sources": [
+        {"title": "MY Bharat — Nasha Mukt Yuva event details", "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=Nasha%20Mukt%20Yuva%20for%20Viksit%20Bharat&key=915219950915"}
+      ]
+    },
+    {
+      "id": "mybharat:guided:aug2026-profile-tooltip",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is the “i” icon next to some fields on the MY Bharat profile?",
+      "aliases": [
+        "What is the i icon on my MY Bharat profile?",
+        "What is the \"i\" icon next to some fields on the MY Bharat profile?"
+      ],
+      "completion": "The “i” icon is a tooltip. When you hover over or tap on it, it provides useful guidance about the information you need to fill in that particular section.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Youth Profile Tool Tips",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-cv-builder-eligibility",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Who can build a CV using MY Bharat’s CV builder?",
+      "aliases": [
+        "Who can use the MY Bharat CV Builder?",
+        "Who can build a CV using MY Bharat's CV builder?"
+      ],
+      "completion": "Any registered user can build a CV using MY Bharat’s CV Builder, after logging into their youth account.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "CV Builder",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "MY Bharat CV Builder",
+          "url": "https://mybharat.gov.in/yuva_register?cvbuilder=1"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:aug2026-cv-builder-disclaimer",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How can the disclaimer be removed from the CVs built through MY Bharat’s CV builder?",
+      "aliases": [
+        "Can I remove the disclaimer from my MY Bharat CV?",
+        "How can the disclaimer be removed from the CVs built through MY Bharat's CV builder?"
+      ],
+      "completion": "The disclaimer cannot be removed from CVs created through the CV builder, as MY Bharat does not take ownership or responsibility for the information provided by the user. The CV builder simply presents the user's input in a formatted template for their convenience.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "CV Builder",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "MY Bharat CV Builder",
+          "url": "https://mybharat.gov.in/yuva_register?cvbuilder=1"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:aug2026-cv-builder-logo",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can I remove MY Bharat logo from my CV?",
+      "aliases": [
+        "Can I remove the MY Bharat logo from my CV?",
+        "How do I remove the MY Bharat logo from the CV I made?"
+      ],
+      "completion": "Yes. Clear the MY Bharat logo checkbox in the CV Builder to leave the logo off your CV.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "CV Builder",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-speech-to-text-troubleshooting",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What should I do if the Speech-to-Text feature isn’t working?",
+      "aliases": [
+        "What should I do if the Speech-to-Text feature isn't working?"
+      ],
+      "completion": "Ensure that your microphone is enabled and allowed for the browser. Refresh the page, check your internet connection, or try using a different browser if the issue continues.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Text to Speech",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-overview",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is the MY Bharat Referral feature?",
+      "aliases": [
+        "What is a MY Bharat referral code?"
+      ],
+      "completion": "The Referral feature allows registered MY Bharat users to generate a unique referral code and invite others to register on the MY Bharat portal.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-generate",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How do I generate my referral code?",
+      "aliases": [
+        "How do I generate a referral code on MY Bharat?",
+        "Where do I create my invitation code on MY Bharat?",
+        "How can I get my own referral code on MY Bharat?"
+      ],
+      "completion": "Go to the Refer section from the left menu and click on the Generate Code button. Your unique referral code will be created.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-generate-once",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can I generate my referral code more than once?",
+      "aliases": [
+        "Can I get more than one referral code on MY Bharat?",
+        "Can I create more than one referral code?",
+        "Can I make several codes to invite people to MY Bharat?"
+      ],
+      "completion": "No. Each user can generate a referral code only once.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-share-code",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How do I share my referral code?",
+      "aliases": [
+        "How do I make a link to invite people to MY Bharat?",
+        "How can I make an MY Bharat referral link to invite my friends?"
+      ],
+      "completion": "After generating your referral code, the Share Code button will be enabled. Click it to choose from the available sharing channels and send your referral code along with the MY Bharat registration link.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-share-content",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is shared when I click the Share Code button?",
+      "completion": "The Share Code button shares your unique referral code and the MY Bharat registration link.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-use-code",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How can a new user use my referral code?",
+      "completion": "The new user can click the shared registration link, complete the registration form, and enter the referral code in the Referral Code field.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-optional",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Is it mandatory to enter a referral code during registration?",
+      "aliases": [
+        "Do I need a referral code to register on MY Bharat?"
+      ],
+      "completion": "No. The Referral Code field is optional.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-reuse",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can multiple people use the same referral code?",
+      "completion": "Yes. There is no limit to the number of new members who can register using a valid referral code.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-invalid",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What happens if I enter an invalid referral code?",
+      "aliases": [
+        "What should I do if my MY Bharat referral code is invalid?",
+        "I entered the wrong invitation code while signing up. How do I proceed?",
+        "My invitation code is invalid. What should I do when registering?"
+      ],
+      "completion": "MY Bharat checks the code during registration and shows an error if it is invalid. Enter a valid code or leave the optional Referral Code field blank to continue.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-verification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Will the system verify my referral code during registration?",
+      "completion": "Yes. The system validates every referral code entered during registration and confirms whether it is valid or invalid.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-code-case",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Do I need to type the referral code in uppercase?",
+      "aliases": [
+        "Is the MY Bharat referral code case sensitive?"
+      ],
+      "completion": "No. Even if you enter it in lowercase or mixed case, the system automatically converts it to uppercase before validation.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-edit-code",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can I edit or change my referral code after generating it?",
+      "completion": "No. Once generated, the referral code is fixed and cannot be changed.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-find-code",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Where can I find my referral code after generating it?",
+      "completion": "You can view it anytime in the Refer section of the MY Bharat portal.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-eligibility",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Who can generate a referral code?",
+      "completion": "Only registered MY Bharat users can generate a referral code.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-referral-invite-limit",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Is there any limit to how many people I can invite?",
+      "completion": "No. You can share your referral code with as many people as you like, and there is no limit on the number of registrations using a valid referral code.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Referral",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-feedback-request-revision",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can we provide feedback when we select “Request for Revision”?",
+      "aliases": [
+        "Can we provide feedback when we select \"Request for Revision\"?"
+      ],
+      "completion": "Yes. You can provide feedback in the Reason for Revision field. Clearly mention what needs to be corrected or resubmitted.\n\nFor example: “Please upload two activity photos and correct the total hours from 90 to 80.”",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Idea Suggestion/Feedback",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-dice-roll-amazing-facts",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What are “Amazing Facts” in the Dice Roll Game?",
+      "aliases": [
+        "What are Amazing Facts in the Dice Roll Game?"
+      ],
+      "completion": "“Amazing Facts!” are informational notes added by the game creator and displayed during the Dice Roll Game. The creator can include facts on different subjects.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Dice and Roll Games",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:aug2026-dashboard-yuva-type",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is \"Yuva Type\"?",
+      "aliases": [
+        "What is Yuva Type on the MY Bharat dashboard?",
+        "What is Yuva Type?"
+      ],
+      "completion": "On the MY Bharat dashboard, Yuva Type is the group the youth belongs to. The filters include MY Bharat, NSS, NCC, BSG and Others. The dashboard data updates when you change the selection.",
+      "title": "MY Bharat FAQs (August 2026)",
+      "section": "Public Dashboard Reports",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-02",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What happens after the VBYLD Quiz?",
+      "aliases": [
+        "What happens after the VBYLD 2027 quiz?",
+        "What is the next stage after the VBYLD 2027 quiz?"
+      ],
+      "completion": "Shortlisted participants move to the VBYLD 2027 Viksit Bharat Essay Challenge. The selection process then continues through the District PPT Championship, State or UT VBYLD, and National VBYLD. Selection is required at each stage.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 quiz results and selection stages",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319695&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-03",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What will happen in the final round of VBYLD 2027?",
+      "aliases": [
+        "When and where is the VBYLD 2027 final round?"
+      ],
+      "completion": "The National Dialogue is scheduled for 10 to 12 January 2027 in New Delhi. Selected State and UT participants in the Viksit Bharat Challenge present their ideas at the national stage. Follow the published programme notice for the presentation format, audience and track-specific instructions.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 programme dates",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308876&lang=2&reg=48"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-05",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How many candidates will be selected from each district, State or UT for VBYLD 2027?",
+      "aliases": [
+        "How many candidates are selected from each district for VBYLD 2027?",
+        "VBYLD 2027: How many candidates will be selected from each district, State or UT?"
+      ],
+      "completion": "The district shortlist can vary with the number of essays received. The revised Viksit Bharat Challenge concept note describes up to 50 essays per district for the PPT round and six presenters advancing in two teams of three. Check the official district and State or UT notices for the numbers that apply and the final national team size.",
+      "title": "MY Bharat — VBYLD 2027 District PPT shortlisting update",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=VBYLD-Challenge-Track-2027-SMS&key=472234591472",
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 — Revised concept note",
+          "url": "https://sports.andamannicobar.gov.in/admin-pannel/whatsnew/20-REVISED%20CONCEPT%20NOTE%20of%20VBYLD2027.pdf"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-07",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can someone outside the age range advance from the VBYLD 2027 quiz?",
+      "aliases": [
+        "Can a person outside the prescribed age group attempt the VBYLD 2027 quiz?",
+        "VBYLD 2027: Can a person outside the prescribed age group attempt the quiz?"
+      ],
+      "completion": "For the VBYLD 2027 selection process, the published age requirement was 15–29 years as of 17 August 2026. Access to the online quiz by itself does not establish eligibility to advance. Check the published rules for your track.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 quiz eligibility and certificate",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308147&lang=2&reg=48"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-08",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Is there any entry or registration fee for the VBYLD Quiz?",
+      "aliases": [
+        "Is the VBYLD 2027 quiz free?",
+        "Is the VBYLD quiz free?",
+        "Is there an entry fee for the VBYLD 2027 quiz?",
+        "Is there any fee for the VBYLD quiz?"
+      ],
+      "completion": "Check the fee terms in the official VBYLD 2027 quiz instructions. The helpdesk guide notes that previous quiz formats were free. Follow the terms published for the 2027 quiz.",
+      "followups": {
+        "and the certificate": "Will participants receive a certificate for the VBYLD 2027 quiz?",
+        "what about the certificate": "Will participants receive a certificate for the VBYLD 2027 quiz?"
+      },
+      "title": "MY Bharat — VBYLD 2027 quiz instructions",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=Viksit-Bharat-Young-Leaders-Dialogue-VBYLD-2027&key=975218263975"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-09",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How many questions were there in the VBYLD 2027 quiz and how much time was given?",
+      "aliases": [
+        "How many questions are there and how much time is given for the VBYLD 2027 quiz?",
+        "How many questions are in the VBYLD 2027 quiz?",
+        "What is the duration of the VBYLD 2027 quiz?",
+        "How many questions are in the VBYLD 2027 quiz and how long is it?",
+        "VBYLD 2027: How many questions are there and how much time is given?"
+      ],
+      "completion": "The Viksit Bharat Quiz for VBYLD 2027 had **20 questions**, a time limit of **10 minutes** and a maximum score of **20 marks**.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 quiz results and selection stages",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319695&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-10",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How many attempts are allowed for the VBYLD 2027 quiz?",
+      "aliases": [
+        "How many attempts did the VBYLD 2027 quiz allow?",
+        "Can I attempt the VBYLD 2027 quiz twice?",
+        "VBYLD 2027: How many attempts are allowed?"
+      ],
+      "completion": "The published VBYLD 2027 quiz instructions allowed **one attempt**. If a technical issue affected your attempt, contact MY Bharat Support for verification before retrying. Any reset or re-attempt requires approval.",
+      "title": "MY Bharat — VBYLD 2027 quiz instructions",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=Viksit-Bharat-Young-Leaders-Dialogue-VBYLD-2027&key=975218263975",
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-11",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What type of questions are asked in the VBYLD Quiz?",
+      "aliases": [
+        "Is the VBYLD 2027 quiz multiple choice?"
+      ],
+      "completion": "The VBYLD 2027 quiz used multiple-choice questions about India, its development journey and the vision of Viksit Bharat @2047.",
+      "title": "MY Bharat — VBYLD 2027 quiz instructions",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=Viksit-Bharat-Young-Leaders-Dialogue-VBYLD-2027&key=975218263975"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-12",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What subjects should I prepare for the VBYLD 2027 quiz?",
+      "aliases": [
+        "What is the syllabus for the VBYLD 2027 quiz?",
+        "What subjects does the VBYLD 2027 quiz cover?",
+        "VBYLD 2027: What subjects should a participant prepare - GK, current affairs, mathematics or other topics?"
+      ],
+      "completion": "The published quiz description focuses on India, its development journey and the vision of Viksit Bharat @2047. Use the official quiz description for topic coverage.",
+      "title": "MY Bharat — VBYLD 2027 quiz instructions",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=Viksit-Bharat-Young-Leaders-Dialogue-VBYLD-2027&key=975218263975"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-13",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Is there a passing score or minimum qualifying mark for the VBYLD 2027 quiz?",
+      "aliases": [
+        "What is the qualifying score for the VBYLD 2027 quiz?",
+        "VBYLD 2027: Is there a passing score or minimum qualifying mark?"
+      ],
+      "completion": "Check the official VBYLD 2027 quiz rules and published shortlist for any applicable qualifying threshold. The quiz score and selection for the Essay Challenge are separate requirements. Use the official shortlist to confirm whether you advanced.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 quiz results and selection stages",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319695&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-14",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Will participants receive a certificate for the VBYLD 2027 quiz?",
+      "aliases": [
+        "Does the VBYLD 2027 quiz give a participation certificate?",
+        "Can I get a certificate for completing the VBYLD 2027 quiz?",
+        "Will I get a certificate for the VBYLD quiz?",
+        "VBYLD 2027: Will participants receive a certificate?"
+      ],
+      "completion": "The published quiz instructions offered a **Certificate of Participation** on completion. Sign in to the MY Bharat account you used for the quiz and check your Youth Profile or the relevant quiz record for the certificate. Merit certificates in other VBYLD tracks depend on the published rules for those tracks.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 quiz eligibility and certificate",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308147&lang=2&reg=48"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-15",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Will VBYLD 2027 winners receive prize money or any cash reward?",
+      "aliases": [
+        "Is there prize money for VBYLD 2027 winners?",
+        "Will I get prize money if I win the VBYLD quiz?",
+        "VBYLD 2027: Will winners receive prize money or any cash reward?"
+      ],
+      "completion": "Check the official notice for your track to confirm any cash prize. The draft concept note proposed certificates of merit and possible prize money for district and State Cultural Track winners. Those proposals do not establish a guaranteed payment for quiz or national-round winners.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-16",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What rewards or benefits will selected youth receive in VBYLD 2027?",
+      "aliases": [
+        "What are the benefits for VBYLD 2027 finalists?",
+        "VBYLD 2027: What rewards or benefits will selected youth receive?"
+      ],
+      "completion": "Depending on the track and stage, selected participants can advance and present their work to panels that may include experts or policymakers. Certificates, recognition, mentoring and any prizes depend on the published rules for the track.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-17",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How will I know whether I have been shortlisted for VBYLD 2027?",
+      "aliases": [
+        "How do I know if I qualified for the VBYLD 2027 district round?",
+        "VBYLD 2027: How will I know whether I have been shortlisted?"
+      ],
+      "completion": "Use official MY Bharat VBYLD announcements for the stage you applied to. For the Stage II essay shortlist, search the official results page by name or MBP ID. Keep your MY Bharat profile and contact details current so you can receive stage instructions.",
+      "title": "MY Bharat — VBYLD 2027 Stage II results",
+      "url": "https://mybharat.gov.in/home_page/vbyld-check-results"
+    },
+    {
+      "id": "mybharat:guided:shortlist-clarification",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How will I know whether I have been shortlisted?",
+      "aliases": [
+        "How do I know if I have been shortlisted?",
+        "How do I know if I've been shortlisted?",
+        "How can I check if I was shortlisted?",
+        "How can I tell if I made the shortlist?"
+      ],
+      "completion": "Check the official shortlist or announcement for the stage you applied to. If you mean the **VBYLD 2027 Stage II Essay Challenge**, open the results page below and search by name or MY Bharat Profile ID (MBP ID). Which programme or stage did you apply for?",
+      "title": "MY Bharat — VBYLD 2027 Stage II results",
+      "url": "https://mybharat.gov.in/home_page/vbyld-check-results",
+      "guidance": true,
+      "followups": {
+        "vbyld": "How will I know whether I have been shortlisted for VBYLD 2027?",
+        "vbyld 2027": "How will I know whether I have been shortlisted for VBYLD 2027?",
+        "vbyld essay": "Where can I check the VBYLD 2027 essay results?",
+        "stage ii": "Where can I check the VBYLD 2027 essay results?",
+        "stage 2": "Where can I check the VBYLD 2027 essay results?"
+      }
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-18",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Where can I check the VBYLD 2027 results?",
+      "aliases": [
+        "Where can I check the VBYLD 2027 essay results?",
+        "How do I check VBYLD 2027 Stage II results?",
+        "Where can I check my VBYLD result?",
+        "Where do I see whether I made the VBYLD 2027 essay shortlist?",
+        "How can I tell if my VBYLD 2027 essay made the shortlist?",
+        "VBYLD 2027: Where can I check the results?"
+      ],
+      "completion": "Use the VBYLD 2027 programme page and official MY Bharat notices for the relevant stage. For Stage II essay results, open the official results page and search by name or MY Bharat Profile ID (MBP ID). If your State or UT results are still pending, check the same page for updates.",
+      "title": "MY Bharat — VBYLD 2027 Stage II results",
+      "url": "https://mybharat.gov.in/home_page/vbyld-check-results"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-19",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "My name is missing or incorrect in the VBYLD 2027 result list. What should I do?",
+      "aliases": [
+        "My name is missing from the VBYLD 2027 shortlist. What should I do?",
+        "VBYLD 2027: My name is missing or incorrect in the result/participant list. What should I do?"
+      ],
+      "completion": "Check the details in your MY Bharat profile. If the results page allows an MBP ID search, use the ID shown on your profile. If the result still looks incorrect, raise a ticket through MY Bharat Support and attach a relevant screenshot there.",
+      "title": "MY Bharat — VBYLD 2027 Stage II results",
+      "url": "https://mybharat.gov.in/home_page/vbyld-check-results",
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-20",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can I change my answer after final submission of the VBYLD 2027 quiz?",
+      "aliases": [
+        "Can I edit my VBYLD 2027 quiz answers after submitting?",
+        "VBYLD 2027: Can I change my answer after final submission?"
+      ],
+      "completion": "Treat the submitted answers as final. You can edit a submission only if the portal explicitly offers that option. A review screen, where available, does not mean the answers are editable or another attempt is available.",
+      "title": "MY Bharat — VBYLD 2027 quiz instructions",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=Viksit-Bharat-Young-Leaders-Dialogue-VBYLD-2027&key=975218263975"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-21",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can I view my submitted answers after completing the VBYLD 2027 quiz?",
+      "aliases": [
+        "How can I review my submitted VBYLD 2027 quiz answers?",
+        "What is the difference between viewing my submitted VBYLD 2027 quiz responses and seeing the officially published correct answers?",
+        "VBYLD 2027: Can I view my submitted answers after completing the quiz?"
+      ],
+      "completion": "If **Quiz Overview** or a submitted-answer review is enabled for this quiz, open the completed attempt to view your submitted responses. Correct answers are visible only if the organisers publish them or enable them in the quiz system.",
+      "title": "MY Bharat — VBYLD 2027 quiz instructions",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=Viksit-Bharat-Young-Leaders-Dialogue-VBYLD-2027&key=975218263975"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-23",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Is the VBYLD Quiz available in all 22 MY Bharat portal languages?",
+      "aliases": [
+        "Which languages are available for the VBYLD 2027 quiz?",
+        "Is the VBYLD quiz available in all 22 portal languages?"
+      ],
+      "completion": "The MY Bharat interface languages and the languages enabled for a quiz are configured separately. Use the language choices shown on the VBYLD 2027 quiz page to see which languages are available for that quiz.",
+      "title": "MY Bharat — VBYLD 2027 quiz instructions",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=Viksit-Bharat-Young-Leaders-Dialogue-VBYLD-2027&key=975218263975"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-24",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can MY Bharat change the VBYLD quiz dates, terms, selection criteria or other conditions?",
+      "aliases": [
+        "Can the VBYLD 2027 rules change?",
+        "Can the dates or selection rules change?",
+        "VBYLD 2027: Can MY Bharat change the quiz dates, terms, selection criteria or other conditions?"
+      ],
+      "completion": "Yes. The latest official MY Bharat or VBYLD 2027 notice governs dates, terms, selection rules and stage procedures. If a draft or older notice differs from a later official instruction, follow the latest official instruction.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-25",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Are MY Bharat employees or people connected with the VBYLD 2027 quiz eligible to win?",
+      "aliases": [
+        "Can MY Bharat employees win the VBYLD 2027 quiz?",
+        "VBYLD 2027: Are MY Bharat employees or persons connected with the quiz eligible to win?"
+      ],
+      "completion": "Check the eligibility section of the published VBYLD 2027 quiz terms. Any restriction on employees or people connected with the quiz applies as stated in those terms.",
+      "title": "MY Bharat — VBYLD 2027 quiz instructions",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=Viksit-Bharat-Young-Leaders-Dialogue-VBYLD-2027&key=975218263975"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-26",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Where can I find photos or videos from a VBYLD 2027 event?",
+      "aliases": [
+        "Where can I get photos from the VBYLD 2027 final round?",
+        "The user participated in a VBYLD event/final round and wants photos or videos. Where can they get them?"
+      ],
+      "completion": "Check the VBYLD programme page, the relevant event in MY Bharat Mega Events, or official MY Bharat announcements for media that has been published. Availability varies by event.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {
+          "title": "MY Bharat Mega Events",
+          "url": "https://mybharat.gov.in/mega_events"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-27",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What are the main tracks proposed under VBYLD 2027?",
+      "aliases": [
+        "What are the six tracks of VBYLD 2027?",
+        "Which tracks are part of VBYLD 2027?"
+      ],
+      "completion": "The programme lists six tracks: Viksit Bharat Challenge, Cultural Track, Design for Bharat, Hack for Social Cause, Youth Entrepreneurs Challenge and Youth Parliament. Check the official notice for the rules and schedule of your chosen track.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-28",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What are the tentative dates for the Viksit Bharat Challenge stages?",
+      "aliases": [
+        "What is the VBYLD 2027 Challenge Track schedule?",
+        "What are the dates for the VBYLD quiz and essay?"
+      ],
+      "completion": "For VBYLD 2027, the quiz ran from **17 August to 30 September 2026**, and the essay submission deadline was extended to **22 October 2026**. District PPT and State or UT schedules are communicated in the applicable stage notices. The National Dialogue is scheduled for **10 to 12 January 2027** in New Delhi. Use the latest official notices for changes.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 quiz results and selection stages",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319695&lang=1&reg=3"
+        },
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 essay deadline extension",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323911&lang=1&reg=3"
+        },
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 programme dates",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308876&lang=2&reg=48"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-29",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How many participants from the VBYLD 2027 quiz moved to the Essay Round?",
+      "aliases": [
+        "How many participants from the VBYLD quiz are expected to move to the essay round?",
+        "How many people move from the quiz to the essay round?",
+        "VBYLD 2027: How many participants from the Quiz are expected to move to the Essay Round?"
+      ],
+      "completion": "The original draft proposed advancing the **top 10%** of quiz participants, capped at **4 lakh**. The Ministry of Youth Affairs and Sports reported that about **5.7 lakh** qualifying participants moved to the Viksit Bharat Essay Challenge. Use the official shortlist to confirm individual qualification.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 quiz results and selection stages",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319695&lang=1&reg=3"
+        },
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 original programme outline",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2301197&lang=2&reg=48"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-30",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is required in the VBYLD 2027 Essay Round?",
+      "aliases": [
+        "What is the word limit for the VBYLD 2027 essay?",
+        "VBYLD 2027: What is required in the Essay Round?"
+      ],
+      "completion": "Shortlisted participants were asked to submit a **500-word essay** on their assigned regional theme through the MY Bharat portal. The Ministry extended the submission deadline to **22 October 2026**. Refer to the official round instructions for assessment and submission details.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 essay deadline extension",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323911&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-31",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What happens in the VBYLD 2027 District Championship or PPT round?",
+      "aliases": [
+        "What happens in the District Championship/PPT round of VBYLD 2027?",
+        "VBYLD 2027: What happens in the District Championship/PPT round?"
+      ],
+      "completion": "Shortlisted essay participants present on their assigned theme at the district-level PPT round. Those selected from that round advance to the State or UT stage. Check the district notice for the venue, presentation length, template and shortlisting rules.",
+      "title": "MY Bharat — VBYLD 2027 District PPT shortlisting update",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=VBYLD-Challenge-Track-2027-SMS&key=472234591472"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-32",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can someone who participated at the national level in a previous VBYLD participate again?",
+      "aliases": [
+        "Can a previous VBYLD national participant join VBYLD 2027 again?"
+      ],
+      "completion": "The draft VBYLD 2027 concept note proposed excluding previous national-level participants from the Viksit Bharat Challenge Track. Check the latest published eligibility rules for confirmation, including whether the restriction applies to your track.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-33",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Are the Viksit Bharat Challenge themes the same for every State?",
+      "aliases": [
+        "How are VBYLD 2027 essay themes assigned?"
+      ],
+      "completion": "VBYLD 2027 uses **ten regional themes** for the Essay Challenge and presentation rounds. The assigned theme depends on the State or UT's regional grouping. Check the official State and theme mapping on MY Bharat.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 quiz results and selection stages",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319695&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-programme-34",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can a participant compete in more than one VBYLD contest or track?",
+      "aliases": [
+        "Can I enter more than one contest in VBYLD 2027?",
+        "Can a participant compete in more than one VBYLD contest/track?"
+      ],
+      "completion": "The draft Cultural Track guidance proposed one event category per participant. Check the published track guidelines for the applicable entry limit and whether you can enter across tracks.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-01",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The VBYLD 2027 quiz link does not open. What should I do?",
+      "aliases": [
+        "What should I do if the VBYLD 2027 quiz link is not opening?",
+        "VBYLD 2027: The quiz link does not open. What should the user do?"
+      ],
+      "completion": "Open the quiz from the official MY Bharat VBYLD page. Check your internet connection and try an updated browser or a private window. If it still fails, raise a technical ticket through MY Bharat Support with the link, error message and screenshot.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-02",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Why are the questions blank on my VBYLD 2027 quiz page?",
+      "aliases": [
+        "The VBYLD 2027 quiz opens but the questions are blank",
+        "VBYLD 2027: The quiz page opens but the questions are blank."
+      ],
+      "completion": "Check your internet connection. If your attempt has not started, try reopening the page in an updated browser. If the attempt is active or attempts are limited, avoid repeated reloads or restarts. Report persistent blank questions through MY Bharat Support with the time, device, browser and a screenshot.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-03",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The VBYLD 2027 quiz auto-submitted after I answered only one question. What should I do?",
+      "aliases": [
+        "Why did my VBYLD 2027 quiz submit after one question?",
+        "VBYLD 2027: Only one question was answered, but the entire quiz got submitted automatically."
+      ],
+      "completion": "Avoid repeatedly trying to start the quiz again. Submit a technical ticket through MY Bharat Support with the time of your attempt, browser or device, and any screenshot. Support can check the submission and attempt status. A reset or re-attempt requires approval.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-04",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "My VBYLD 2027 quiz was submitted before I finished. What should I do?",
+      "aliases": [
+        "My VBYLD 2027 quiz submitted before I answered all the questions",
+        "VBYLD 2027: The quiz was submitted before all questions were completed."
+      ],
+      "completion": "Check whether the timer had expired. If it submitted early without you selecting Submit, report the approximate time, device, browser and a screenshot through MY Bharat Support. A re-attempt can be granted only under the applicable rules.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-05",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "I cannot see the Submit button on the VBYLD 2027 quiz. What should I do?",
+      "aliases": [
+        "The Submit button is not visible in my VBYLD 2027 quiz",
+        "VBYLD 2027: The Submit button is not visible."
+      ],
+      "completion": "Scroll to the bottom of the page and check your browser zoom or display scaling. If the button remains missing, raise a technical ticket through MY Bharat Support and attach a screenshot. Avoid repeated restarts if an attempt is active.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-06",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The Submit button in the VBYLD 2027 quiz is visible but does not work. What should I do?",
+      "aliases": [
+        "Why is the VBYLD 2027 quiz Submit button not clickable?",
+        "VBYLD 2027: The Submit button is visible but not clickable."
+      ],
+      "completion": "Check that you completed any required questions or actions and that your internet connection is stable. If the button stays inactive, report the attempt details and a screenshot through MY Bharat Support. Avoid repeated reloads during an active attempt.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-07",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The VBYLD 2027 quiz page froze while the timer was running. What should I do?",
+      "aliases": [
+        "The VBYLD 2027 quiz is frozen but the timer is running",
+        "VBYLD 2027: The timer is running but the quiz page is frozen or not responding."
+      ],
+      "completion": "Take a screenshot and note the approximate time the page froze, your browser, device and connection. The timer or attempt may continue even when the page is unresponsive. Report the issue through MY Bharat Support for verification. Additional time or another attempt requires approval.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-08",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "I was logged out during the VBYLD 2027 quiz. What should I do?",
+      "aliases": [
+        "How do I resume the VBYLD 2027 quiz after being logged out?",
+        "VBYLD 2027: The user was logged out while attempting the quiz."
+      ],
+      "completion": "Sign in again with the same MY Bharat account and check whether your existing attempt can be resumed or is marked submitted. If the attempt is missing or was submitted before you finished, raise a technical ticket through MY Bharat Support with the logout time and any error or screenshot.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-09",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "I completed the VBYLD 2027 quiz, but my completion status is missing. What should I do?",
+      "aliases": [
+        "VBYLD 2027: The user completed the quiz but completion status is not displayed."
+      ],
+      "completion": "Sign out and sign back in with the same MY Bharat account, then check **My Quiz** or your participation record. If completion still does not appear, raise a technical ticket through MY Bharat Support with the submission time and any confirmation or screenshot.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-10",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Why is my VBYLD 2027 quiz attempt missing from My Quiz?",
+      "aliases": [
+        "I took the VBYLD 2027 quiz and it is not showing in My Quiz",
+        "VBYLD 2027: The quiz was attempted but it is not showing in My Quiz."
+      ],
+      "completion": "Sign in with the same MY Bharat account you used for the quiz and check **My Quiz** again. If the attempt is still missing, submit a technical ticket through MY Bharat Support and attach any available confirmation of participation.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-11",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "I submitted the VBYLD 2027 quiz but did not receive my certificate. What should I do?",
+      "aliases": [
+        "Why is my VBYLD 2027 quiz certificate missing?",
+        "VBYLD 2027: The user submitted the quiz but did not receive a certificate."
+      ],
+      "completion": "Sign in with the same account and check that the quiz is marked completed. Then check your Youth Profile and the quiz record for the participation certificate. If it is still unavailable, report the issue through MY Bharat Support with a screenshot of the completed attempt.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 quiz eligibility and certificate",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308147&lang=2&reg=48"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-12",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "My VBYLD 2027 quiz certificate has the wrong name. What should I do?",
+      "aliases": [
+        "How do I fix the name on my VBYLD 2027 certificate?",
+        "VBYLD 2027: The certificate has the wrong name or incorrect profile details."
+      ],
+      "completion": "Check and correct your profile details in your MY Bharat account. If the certificate still shows incorrect information, raise a ticket through MY Bharat Support and provide the certificate screenshot and corrected details there.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-13",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "I cannot select my language in the VBYLD 2027 quiz. What should I do?",
+      "aliases": [
+        "VBYLD 2027: The user cannot select the desired quiz language."
+      ],
+      "completion": "Check the languages listed on the quiz page. The quiz uses only the languages shown there. If your language is listed but you cannot select it, report the issue through MY Bharat Support with a screenshot and your browser or device details.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "related_sources": [
+        {
+          "title": "MY Bharat — VBYLD 2027 quiz instructions",
+          "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=Viksit-Bharat-Young-Leaders-Dialogue-VBYLD-2027&key=975218263975"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-14",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Why is the answer overview missing after I submitted the VBYLD 2027 quiz?",
+      "aliases": [
+        "VBYLD 2027: The answer overview/preview is not available after submission."
+      ],
+      "completion": "Review is available only when **Quiz Overview** or an equivalent feature is enabled for that quiz. If the portal indicates review is enabled but the option is missing, raise a technical ticket through MY Bharat Support with the quiz details and a screenshot.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-15",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "I think my VBYLD 2027 quiz score is incorrect. What should I do?",
+      "aliases": [
+        "How do I report a wrong VBYLD 2027 quiz score?",
+        "VBYLD 2027: The user sees an incorrect score or believes the score was calculated wrongly."
+      ],
+      "completion": "Report the displayed score and submission details through MY Bharat Support and attach a screenshot there. The support team can review the issue against the official quiz rules.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-16",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "My answer was not saved when I moved to the next VBYLD 2027 quiz question. What should I do?",
+      "aliases": [
+        "VBYLD 2027: The user selected an answer but the selection was not saved when moving to the next question."
+      ],
+      "completion": "Note the question number, time, device, browser and internet connection. If the attempt is still active, avoid repeated reloads. If the answer state is still being lost, raise a technical ticket through MY Bharat Support with those details and any screenshot.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-17",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "I could not start the VBYLD 2027 quiz during the announced period. What should I do?",
+      "aliases": [
+        "Why could I not start the VBYLD 2027 quiz during the announced period?",
+        "VBYLD 2027: The user is unable to start the quiz even though it is within the announced period."
+      ],
+      "completion": "Check that you used the correct MY Bharat account and met the participation conditions and timing shown on the official quiz page. If the start button was unavailable within that window, report the issue through MY Bharat Support with the time and a screenshot. The 2027 quiz period ended on 30 September 2026.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 quiz results and selection stages",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319695&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-18",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "My VBYLD 2027 quiz says attempt already used, but I never finished. What should I do?",
+      "aliases": [
+        "What should I do if my VBYLD 2027 quiz says attempt already used?",
+        "VBYLD 2027: The user receives an \"attempt already used\" message but says they never completed the quiz."
+      ],
+      "completion": "Use the same MY Bharat account and avoid repeated retries. Report the message through MY Bharat Support with the time you first opened the attempt, your device or browser and a screenshot. Support can verify the attempt status. A reset requires approval.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-19",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How do I report a question or answer option that appears wrong in the VBYLD 2027 quiz?",
+      "aliases": [
+        "What should I do if a question in the VBYLD 2027 quiz is wrong?",
+        "VBYLD 2027: The user reports that a quiz question, answer option, or stated correct answer appears to be wrong. What should the helpdesk do?"
+      ],
+      "completion": "Use MY Bharat Support to report the quiz name, question number, selected language, attempt time and a screenshot or the disputed text and options. If the quiz is live, make that clear in the ticket. The programme team reviews content disputes, and any correction is communicated through official channels.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-20",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The portal instructions differ from the draft VBYLD concept note. Which should I follow?",
+      "aliases": [
+        "The portal instructions differ from the draft/tentative VBYLD concept note. What should the Helpdesk do?"
+      ],
+      "completion": "Follow the latest officially published MY Bharat or VBYLD 2027 instruction. If the discrepancy affects eligibility, dates, attempts, selection or progression and the published wording is unclear, send the conflicting text or a screenshot through official MY Bharat Support.",
+      "title": "MY Bharat VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:vbyld-helpdesk-technical-21",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What should I do if a VBYLD 2027 quiz question conflicts with the published guidelines?",
+      "aliases": [
+        "How do I report an outdated fact in a VBYLD 2027 quiz question?",
+        "The user says the quiz question is based on an outdated or conflicting fact from VBYLD guidelines. What should the Helpdesk do?"
+      ],
+      "completion": "Report the discrepancy through MY Bharat Support. Include the question number, language, a screenshot or the question and options, and the link or title of the conflicting guideline. If the quiz is live, mention that in the ticket so the programme team can review it promptly.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:workbook-helpline",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is the MY Bharat helpline number?",
+      "aliases": [
+        "What is the MY Bharat helpline number and support page?",
+        "How do I contact MY Bharat Support?",
+        "What is the MY Bharat support number?",
+        "What's your customer care number?",
+        "What is the MY Bharat customer care number?",
+        "What is the toll-free number?",
+        "Can I call MY Bharat?",
+        "How can I speak with someone from MY Bharat?",
+        "How do I talk to a person at MY Bharat?",
+        "What is the helpdesk phone number?",
+        "Where can I get help with MY Bharat?",
+        "Support"
+      ],
+      "completion": "Call MY Bharat toll-free at **1800 2122 729** or **14472**, from **8 AM to 8 PM**. To contact the team online, open [MY Bharat Support](https://mybharat.gov.in/pages/support) and select **Raise Ticket**.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "followups": {
+        "what are the hours": "What are the MY Bharat helpline hours?",
+        "when can i call": "What are the MY Bharat helpline hours?",
+        "how do i raise one": "How do I raise a support ticket?"
+      }
+    },
+
+    {
+      "id": "mybharat:guided:support-hours",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What are the MY Bharat helpline hours?",
+      "aliases": [
+        "What time does your helpline close?",
+        "When can I call MY Bharat Support?",
+        "When is the MY Bharat helpdesk open?",
+        "What are the timings for calling the help desk?",
+        "When does the customer support line stop taking calls?",
+        "When does support open?",
+        "Is MY Bharat support available 24/7?",
+        "Is the MY Bharat helpline open today?",
+        "Is the support team available right now?",
+        "Is the MY Bharat Support helpline open on weekends?",
+        "Can I call the MY Bharat helpline on a holiday?"
+      ],
+      "completion": "MY Bharat lists its toll-free helpline hours as **8 AM to 8 PM**. Call **14472** or **1800 2122 729** during those hours. For weekend or holiday availability, check the support page or use **Raise Ticket** to submit your request online.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "MY Bharat ticket portal",
+          "url": "https://support.mybharat.gov.in/"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:support-raise-ticket",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How do I raise a support ticket?",
+      "aliases": [
+        "Where can I get MY Bharat help or raise a support ticket?",
+        "Where can I raise a MY Bharat support ticket?",
+        "Where on MY Bharat do I report a technical issue?",
+        "How do I report a technical problem with MY Bharat?",
+        "Where can I log a technical complaint about the website?",
+        "How do I log an issue against the MY Bharat portal?",
+        "How do I make a complaint on MY Bharat?",
+        "Where can I file a complaint?",
+        "How can I complain about the portal?",
+        "How can I submit a grievance to MY Bharat?",
+        "Open a support ticket",
+        "Raise a ticket",
+        "How can I submit a support request?",
+        "MY Bharat support ticket link"
+      ],
+      "completion": "1. Open [MY Bharat Support](https://mybharat.gov.in/pages/support) and select **Raise Ticket**.\n2. Use a valid mobile number or email address and describe what happened. Include the affected page and any error message. Keep your password and OTP private.\n3. Save the ticket number you receive. You can use it to check the status online.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "related_sources": [
+        {
+          "title": "MY Bharat ticket portal",
+          "url": "https://support.mybharat.gov.in/"
+        }
+      ],
+      "followups": {
+        "how do i track it": "Where can I track a support ticket?",
+        "how do i check it": "Where can I track a support ticket?",
+        "what details should i include": "What details should I include in a support ticket?"
+      }
+    },
+    {
+      "id": "mybharat:guided:support-ticket-details",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What details should I include in a support ticket?",
+      "aliases": [
+        "What information does MY Bharat Support need?",
+        "What should I write in my complaint?",
+        "What information should I send when reporting a technical problem?",
+        "What details do I need to report a problem?",
+        "Can I attach a screenshot when reporting an error?"
+      ],
+      "completion": "Describe the issue in the official ticket form. Include the page or feature, the action you tried, when it happened and the exact error message. If the form lets you attach a screenshot, hide any personal information that Support does not need. Keep passwords and OTPs private.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "related_sources": [
+        {
+          "title": "MY Bharat ticket portal",
+          "url": "https://support.mybharat.gov.in/"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:support-track-ticket",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Where can I track a support ticket?",
+      "aliases": [
+        "How do I check my ticket status?",
+        "How do I track my MY Bharat ticket?",
+        "How can I follow up on my helpdesk ticket?",
+        "Support ticket status",
+        "What is my ticket status?",
+        "Where can I view the reply to my complaint?",
+        "How can I check the status of my MY Bharat complaint?",
+        "How can I tell if my helpdesk ticket has been resolved?",
+        "What happened to the complaint I raised?",
+        "Where is my support request update?",
+        "Do I need an OTP to track my ticket?"
+      ],
+      "completion": "I can't look up your ticket from this chat. Open **Check Ticket Status**, select **Ticket Number**, and enter the number and the same mobile number or email you used to raise it. Select **View Ticket Status** to see its progress and any reply. Tracking an individual ticket by number does not require an OTP. To view all your tickets by mobile number or email, verify with an OTP.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "related_sources": [
+        {
+          "title": "Check Ticket Status",
+          "url": "https://support.mybharat.gov.in/ticket-status"
+        }
+      ],
+      "followups": {
+        "what if i lost it": "How can I view my support tickets without the ticket number?",
+        "i don't have it": "How can I view my support tickets without the ticket number?",
+        "what if i don't have the number": "How can I view my support tickets without the ticket number?"
+      }
+    },
+    {
+      "id": "mybharat:guided:support-track-without-number",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How can I view my support tickets without the ticket number?",
+      "aliases": [
+        "I lost my ticket reference",
+        "How do I find a ticket if I don't know the number?",
+        "I forgot my support ticket number",
+        "How can I find my tickets if I lost the reference number?",
+        "Can I check my complaint without a ticket number?",
+        "How can I track a support ticket without a ticket number?",
+        "Where can I see all my support tickets?",
+        "Can I track my ticket using only my mobile number?",
+        "How can I see my tickets by email?"
+      ],
+      "completion": "Open **Check Ticket Status** and choose **Mobile Number** or **Email ID**. Use the registered mobile number or email and enter the OTP on the official ticket page. Select **Continue to My Tickets** to view your requests. If you no longer have access to that contact, call **14472** or **1800 2122 729** for help.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "related_sources": [
+        {
+          "title": "Check Ticket Status",
+          "url": "https://support.mybharat.gov.in/ticket-status"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:support-ticket-verification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What if I cannot verify my MY Bharat support ticket?",
+      "aliases": [
+        "I can't open my support ticket with my email",
+        "My ticket number is not recognised",
+        "The ticket tracking page rejects my phone number",
+        "My support ticket OTP did not arrive",
+        "The verification code to access my support request never showed up",
+        "I didn't get an OTP from the support ticket portal",
+        "My support ticket number is invalid"
+      ],
+      "completion": "For ticket-number tracking, enter the exact ticket number and the same mobile number or email you used to raise it. If you chose to view all tickets by mobile or email, check the contact you entered and use **Resend** on the official verification screen if needed. For further help, call **14472** or **1800 2122 729**.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "related_sources": [
+        {
+          "title": "Check Ticket Status",
+          "url": "https://support.mybharat.gov.in/ticket-status"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:support-ticket-response-time",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How long does MY Bharat Support take to respond to a ticket?",
+      "aliases": [
+        "What is the support ticket turnaround time?",
+        "When will my support ticket get a reply?",
+        "When should I expect a response to my support request?",
+        "How long will my complaint take to resolve?",
+        "Nobody has responded to my support ticket",
+        "How do I follow up on an unanswered support ticket?",
+        "MY Bharat support has not replied to my ticket"
+      ],
+      "completion": "MY Bharat’s public support page gives no fixed response time. Use **Check Ticket Status** for updates. If you need to follow up, call **14472** or **1800 2122 729** and have your ticket number ready.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "related_sources": [
+        {
+          "title": "Check Ticket Status",
+          "url": "https://support.mybharat.gov.in/ticket-status"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:support-postal-address",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is the MY Bharat Support postal address?",
+      "aliases": [
+        "Where do I mail my complaint?",
+        "What is the MY Bharat office address for support?",
+        "What is the mailing address for the MY Bharat helpdesk?",
+        "Where can I send a letter to MY Bharat?",
+        "What is the mailing address for MY Bharat complaints?",
+        "Where is the MY Bharat national office?"
+      ],
+      "completion": "Address your letter to the **Office of Director (MY Bharat)**, Department of Youth Affairs, Ministry of Youth Affairs and Sports, Zone-3, GPOA-3, Netaji Nagar, New Delhi – 110023.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:support-email",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is the general MY Bharat support email address?",
+      "aliases": [
+        "MY Bharat support email address",
+        "Can I email MY Bharat Support?",
+        "How do I send an email to the helpdesk?",
+        "What is the email ID for support?",
+        "What is the support email for the website?",
+        "What is the MY Bharat customer care email ID?",
+        "MY Bharat helpdesk email ID"
+      ],
+      "completion": "The public MY Bharat Support page does not list a general support email address. Select **Raise Ticket** to submit your issue using your email address, or call **14472** or **1800 2122 729**.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "related_sources": [
+        {
+          "title": "MY Bharat ticket portal",
+          "url": "https://support.mybharat.gov.in/"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:support-registration",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What should I do if I cannot complete MY Bharat registration?",
+      "aliases": [
+        "Unable to register in MY Bharat",
+        "I can't register on the MY Bharat portal",
+        "I cannot register on MY Bharat",
+        "My registration form won't submit",
+        "MY Bharat registration is not working",
+        "I cannot complete MY Bharat registration"
+      ],
+      "completion": "If you’re stuck at registration, check that your mobile number or email is correct and that all required fields are filled. If the verification code hasn’t arrived, select **Resend OTP** when available. If you’re still blocked, open [MY Bharat Support](https://mybharat.gov.in/pages/support) and report the registration step and exact error message. Keep your OTP and password private.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:support-profile",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What if my MY Bharat profile details are missing or incorrect?",
+      "aliases": [
+        "My profile name is wrong",
+        "My name is incorrect on my MY Bharat profile",
+        "I can't update my profile",
+        "I need help with my profile name",
+        "My MY Bharat profile details are missing"
+      ],
+      "completion": "Sign in, open **MY Bharat Profile**, and check **About** and **Basic Info**. Correct the field if editing is available. If it’s missing or you can’t edit it, use [MY Bharat Support](https://mybharat.gov.in/pages/support) and specify the field and the error you see.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:support-quiz-not-working",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What should I do if a MY Bharat quiz is not working?",
+      "aliases": [
+        "My quiz keeps crashing",
+        "I need help with a quiz error",
+        "I am having a problem taking a MY Bharat quiz"
+      ],
+      "completion": "If you’re in an active quiz attempt, avoid repeatedly reloading the page. Note the quiz name, whether the attempt is still active or has ended, the time, and any error message. Report the issue through [MY Bharat Support](https://mybharat.gov.in/pages/support).",
+      "title": "MY Bharat Quizzes",
+      "url": "https://mybharat.gov.in/quizzes/yuva/",
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:support-application",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What should I do if I cannot apply for a MY Bharat opportunity?",
+      "aliases": [
+        "I can't apply for an ELP",
+        "The MY Bharat programme application form won't submit",
+        "I am unable to apply for an event",
+        "My volunteer application form is not working"
+      ],
+      "completion": "Open the programme listing and check its eligibility requirements and application deadline. If you’re eligible and the application is open but an error still prevents you from applying, report it through [MY Bharat Support](https://mybharat.gov.in/pages/support). Include the programme name, the step where you got stuck, and the error message.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:support-login",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What if I face issues during login or registration?",
+      "aliases": [
+        "I can't sign in to MY Bharat",
+        "Unable to log in",
+        "I cannot log in",
+        "My login is not working",
+        "I am unable to access my MY Bharat account",
+        "I no longer have my registered mobile number or email",
+        "Can support help me with my lost mobile number?",
+        "How do I recover my MY Bharat account after losing my phone number?"
+      ],
+      "completion": "For sign-in, check that you’re using your registered details. Select **Login with OTP** if you can access your registered mobile number or email, or **Forgot Password** to reset your password. If you can’t access your registered contact or still can’t sign in or register, select **Raise Ticket** on [MY Bharat Support](https://mybharat.gov.in/pages/support) or call **14472** or **1800 2122 729**.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "related_sources": [
+        {
+          "title": "MY Bharat FAQs",
+          "url": "https://mybharat.gov.in/faqs"
+        },
+        {
+          "title": "MY Bharat ticket portal",
+          "url": "https://support.mybharat.gov.in/"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:support-login-otp",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What can I do if my MY Bharat login OTP did not arrive?",
+      "aliases": [
+        "My login OTP did not arrive",
+        "I did not receive my sign-in OTP",
+        "How do I resend the MY Bharat login OTP?",
+        "MY Bharat login verification code did not come",
+        "The OTP expired when I tried to log in",
+        "What do I do if my password reset OTP is missing?",
+        "My forgot password OTP did not arrive",
+        "OTP is not coming",
+        "I am not getting an OTP"
+      ],
+      "completion": "Check the registered mobile number or email address you used. On the official verification screen, select **Resend OTP** when available and enter the latest code before it expires. If you’re signing in and know your password, you can choose **Login with Password**. If the OTP still doesn’t arrive, contact MY Bharat Support.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:support-technical-error",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What should I do if the MY Bharat portal shows a technical error?",
+      "aliases": [
+        "The portal is returning a 502 error",
+        "The MY Bharat website is not working",
+        "MY Bharat site is down",
+        "Is the MY Bharat website down right now?",
+        "I keep seeing a server error on MY Bharat",
+        "The MY Bharat portal keeps throwing an error",
+        "My Bharath portal keeps thowing an error",
+        "The MY Bharat portal shows a blank page",
+        "The MY Bharat app keeps crashing",
+        "MY Bharat portal is not loading today",
+        "How do I report a broken page on MY Bharat?"
+      ],
+      "completion": "If a MY Bharat page fails to load, check your connection and try again. If the error persists, use **Raise Ticket** and include the affected page, time and exact error message. I can’t verify a live outage from here. If the ticket portal is also unavailable, call **14472** or **1800 2122 729**.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "MY Bharat ticket portal",
+          "url": "https://support.mybharat.gov.in/"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:support-website-feedback",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How can I give website feedback?",
+      "aliases": [
+        "Where can I rate the MY Bharat website?",
+        "How can I send feedback about the MY Bharat portal?",
+        "How do I give general feedback to MY Bharat?",
+        "Where is the feedback form on MY Bharat?"
+      ],
+      "completion": "Open the [MY Bharat homepage](https://mybharat.gov.in/), scroll to the footer and select **Feedback**. Use the form to share your comments about the website. If you need help resolving a specific technical or account issue, select **Raise Ticket** on MY Bharat Support.",
+      "title": "MY Bharat homepage",
+      "url": "https://mybharat.gov.in/",
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:support-credentials",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can I share my OTP with support?",
+      "aliases": [
+        "The helpdesk is asking for my OTP",
+        "Does MY Bharat Support need my password?",
+        "Should I tell customer care my OTP?",
+        "What information should I keep private when asking for help?"
+      ],
+      "completion": "Keep your OTP and password private. Enter your OTP only on the official MY Bharat or support verification page. If a caller or message asks you to share the code or password, use the official support page or call **14472** or **1800 2122 729** to check the request.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "related_sources": [
+        {
+          "title": "Check Ticket Status",
+          "url": "https://support.mybharat.gov.in/ticket-status"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:support-certificate-missing",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What can I do if my MY Bharat certificate is missing?",
+      "aliases": [
+        "My MY Bharat certificate is not showing",
+        "My certificate is not in my profile",
+        "I completed the activity but my MY Bharat certificate is missing",
+        "The certificate download is not working"
+      ],
+      "completion": "Which certificate do you mean: registration, quiz, volunteering or another programme? For registration, check your MY Bharat Profile Page after completing registration. For an activity, check the certificate instructions for that activity. If the certificate should be available and still does not appear, raise a MY Bharat Support ticket with the certificate type and activity name.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "MY Bharat FAQs",
+          "url": "https://mybharat.gov.in/faqs"
+        },
+        {
+          "title": "MY Bharat ticket portal",
+          "url": "https://support.mybharat.gov.in/"
+        }
+      ],
+      "followups": {
+        "registration": "How can I download my registration certificate?",
+        "my registration certificate": "How can I download my registration certificate?"
+      }
+    },
+    {
+      "id": "mybharat:guided:workbook-job-portal",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Is MY Bharat a job portal?",
+      "completion": "No, MY Bharat is not a job portal. It lists experiential learning, volunteering and quizzes. It also connects users with career support through the National Career Service (NCS). Check the individual listing for what each opportunity offers.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "MY Bharat",
+          "url": "https://mybharat.gov.in/"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-forgot-password",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "I forgot my password. What should I do?",
+      "aliases": [
+        "What happens if I forget my password?",
+        "How do I reset my MY Bharat password?",
+        "I cannot remember my MY Bharat password. How can I get back in?",
+        "I can't remember my MY Bharat login password. What should I do?",
+        "How can I get back into MY Bharat if I forgot my password?"
+      ],
+      "completion": "Select **Forgot Password** on the MY Bharat login page. Verify the OTP sent to your registered mobile number or email on the portal, then follow the prompts to set a new password. Keep your OTP and password private.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "MY Bharat",
+          "url": "https://mybharat.gov.in/"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-multiple-roles",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can I use one account for more than one role?",
+      "aliases": [
+        "Can I manage multiple roles under one account?",
+        "How do I open more than one role using the same MY Bharat account?",
+        "Do I need separate MY Bharat accounts for youth and organisation roles?"
+      ],
+      "completion": "Yes. One MY Bharat account can manage multiple roles, such as youth, a MY Bharat Organisation (MBO) user, or nodal officer, depending on the roles assigned to you. If you need help getting access to an assigned role, contact MY Bharat Support.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:workbook-cv-builder-cost",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Do I have to pay for the CV Builder?",
+      "aliases": [
+        "Is there a separate subscription for MY Bharat CV Builder?",
+        "Is the MY Bharat CV Builder free?",
+        "Can I make a CV without paying on MY Bharat?",
+        "Can I use the MY Bharat CV Builder without paying?"
+      ],
+      "completion": "The MY Bharat CV Builder is free for all users.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "MY Bharat CV Builder",
+          "url": "https://mybharat.gov.in/yuva_register?cvbuilder=1"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-event-gallery-upload",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What image formats and size can I upload to an event gallery?",
+      "aliases": [
+        "What are the supported formats and size limits for uploading Event images?",
+        "What's the largest photo allowed in a MY Bharat event gallery?",
+        "What is the maximum file size for photos in the MY Bharat Event Gallery?",
+        "What is the photo upload limit for the MY Bharat Event Gallery?"
+      ],
+      "completion": "Event Gallery images can be in **JPEG, JPG or PNG** format. Each image can be up to **500 KB**. Images uploaded by youth are reviewed for approval before they appear in the gallery.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:workbook-volunteer-allowance",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Will volunteers get food or travel allowance?",
+      "aliases": [
+        "Will the host provide food & beverages or any travel allowance to volunteers?",
+        "Are volunteers compensated for transport or meals?",
+        "Do volunteering events provide meals or reimburse travel?",
+        "Do MY Bharat volunteers get reimbursed for travel?",
+        "Will I get a travel allowance for volunteering?",
+        "Is food provided at Volunteer for Bharat events?"
+      ],
+      "completion": "Food, refreshments and travel allowances vary by the hosting MY Bharat Organisation (MBO). Check the event listing or ask the host what it provides.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "Volunteer for Bharat",
+          "url": "https://mybharat.gov.in/vo/pages/events"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-activity-rewards",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What kinds of rewards can I get on MY Bharat?",
+      "aliases": [
+        "What types of Rewards can I receive on MY Bharat?"
+      ],
+      "completion": "Depending on the activity or programme, MY Bharat rewards can include points, badges, certificates or other recognition.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:workbook-mentor-work-experience",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Do I need work experience to become a mentor?",
+      "aliases": [
+        "Is work experience required to apply as a mentor?",
+        "What do I need to do before applying to be a MY Bharat mentor?",
+        "What is required before applying to become a mentor on MY Bharat?"
+      ],
+      "completion": "Yes. Add your work experience to your MY Bharat profile before applying to become a mentor. Submit the completed application for approval.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:workbook-international-mobile",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Do I need an Indian mobile number to register as an international user?",
+      "aliases": [
+        "Is an Indian mobile number required for International User registration?",
+        "Can I create an international MY Bharat account without an Indian phone number?",
+        "Can I register as an international user without an Indian SIM?"
+      ],
+      "completion": "No. An Indian mobile number is not required to register as an international MY Bharat user.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:workbook-organisation-types",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What types of organisations can join MY Bharat?",
+      "aliases": [
+        "What types of organizations can be onboard on the MY Bharat Portal?"
+      ],
+      "completion": "MY Bharat supports these five organisation types: government entities, knowledge institutions, for-profit organisations, not-for-profit organisations and youth clubs.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:workbook-sign-in",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How do I log in to my account?",
+      "aliases": [
+        "How do I login later in my MY Bharat account?",
+        "How do I log in to my MY Bharat account?",
+        "What credentials can I use to sign in to MY Bharat?",
+        "Which sign-in details does MY Bharat accept?",
+        "Can I log in using my MY Bharat Profile ID?"
+      ],
+      "completion": "On the MY Bharat sign-in page, enter your registered mobile number, email address or **MY Bharat Profile ID (MBP ID)**. Then sign in with your password or request and verify an OTP on the portal.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "MY Bharat",
+          "url": "https://mybharat.gov.in/"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-nss-registration",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How do I register as an NSS volunteer?",
+      "aliases": [
+        "How do I register as an NSS Volunteer on MY Bharat?"
+      ],
+      "completion": "Start with the regular MY Bharat registration. Choose **Youth** as your role and **NSS** as your Youth Type. Select your school or college, fill in your state, district and other required details, then submit the form.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "Register on MY Bharat",
+          "url": "https://mybharat.gov.in/yuva_register"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-apply-as-mentor",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How do I become a mentor?",
+      "aliases": [
+        "How can I become a mentor on the MY Bharat portal?"
+      ],
+      "completion": "Sign in and open your MY Bharat profile. Select **Become a Mentor**, complete the required details, preview the application and submit it for approval.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:workbook-organisation-registration",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How can I create an organisation on the portal?",
+      "aliases": [
+        "How can I create an organization on the MY Bharat Portal?"
+      ],
+      "completion": "Register on MY Bharat and sign in. Open your Profile, go to **MY Bharat Organizations**, and select **Create Organization**. Enter the required details, preview them, accept the Terms and Conditions, and submit.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "Register on MY Bharat",
+          "url": "https://mybharat.gov.in/yuva_register"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-vbyld-age-example",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "I am 31. Can I still attempt the VBYLD quiz?",
+      "completion": "For VBYLD 2027 advancement, the published age band was **15–29 years as of 17 August 2026**. The relevant date is your age on that cutoff date. Check the published rules for your track to confirm eligibility.",
+      "title": "VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "related_sources": [
+        {
+          "title": "Published VBYLD 2027 quiz eligibility",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308147&lang=2&reg=48"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-vbyld-national-team-count",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How many teams from each state go to the national round?",
+      "aliases": [
+        "How many teams from each state go to the VBYLD 2027 national round?"
+      ],
+      "completion": "If you mean the VBYLD 2027 Viksit Bharat Challenge, the draft concept note proposed up to **15 teams of three per State** and **10 teams of three per Union Territory**. The latest official State or UT notice determines the applicable team size.",
+      "title": "VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:workbook-quiz-auto-submitted",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "My quiz was submitted automatically after I answered only one question. Please give me another attempt.",
+      "aliases": [
+        "Only one question was answered, but the entire quiz got submitted automatically."
+      ],
+      "completion": "Avoid repeated retries. Raise a technical ticket through MY Bharat Support. In the ticket, include your MY Bharat ID, quiz name, approximate time, device and browser, screenshot if available, and the attempt status. Support can verify what happened. Another attempt requires approval.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:workbook-quiz-link",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The quiz link does not open.",
+      "aliases": [
+        "The quiz link is not opening. What should I do?",
+        "The quiz link does not open. What should the user do?"
+      ],
+      "completion": "Open the quiz from MY Bharat Quizzes or the official VBYLD programme page. Check your internet connection. If your attempt has not started, try reopening the page in an updated browser or on another device. Report a persistent error through MY Bharat Support.",
+      "title": "MY Bharat Quizzes",
+      "url": "https://mybharat.gov.in/quizzes/yuva/",
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 programme",
+          "url": "https://mybharat.gov.in/vbyld-2027"
+        },
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-quiz-submit-button",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The Submit button is visible but I cannot click it.",
+      "aliases": [
+        "The Submit button is visible but not clickable.",
+        "I can see Submit but the button does not respond."
+      ],
+      "completion": "Confirm that you completed any mandatory questions or actions and your connection is stable. If Submit still does not respond, report it through MY Bharat Support with a screenshot and your attempt details. Avoid repeated reloads during an active attempt.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:workbook-quiz-attempt-used",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "It says 'attempt already used' but I never finished the quiz.",
+      "aliases": [
+        "The user receives an \"attempt already used\" message but says they never completed the quiz."
+      ],
+      "completion": "Use the same account and avoid repeated retries. Raise a ticket through MY Bharat Support with the quiz name, approximate attempt time, your browser or device and a screenshot of the message. Support can check the attempt status. A reset requires approval.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:workbook-quiz-certificate-missing",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "I submitted the quiz but did not get a certificate.",
+      "aliases": [
+        "The user submitted the quiz but did not receive a certificate.",
+        "I finished the quiz but did not get my participation certificate."
+      ],
+      "completion": "Check the instructions for your quiz to see whether it offers a participation certificate and confirm that the attempt is marked complete. When a certificate is offered, check your quiz record or Youth Profile. If it is still missing, report it through MY Bharat Support.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-quiz-score-dispute",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "I think my quiz score is calculated wrongly.",
+      "aliases": [
+        "The user sees an incorrect score or believes the score was calculated wrongly."
+      ],
+      "completion": "Ask MY Bharat Support to verify the score. In the official ticket, include your MY Bharat ID, quiz name, submission time, displayed score and a screenshot if available. Support can review the score against the quiz rules.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:workbook-quiz-issue-report",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What details should I share when I report a quiz problem?",
+      "completion": "In the official MY Bharat Support ticket, include your MY Bharat ID, registered mobile number or email, quiz name, date and approximate time, device, browser, screenshot or error message, and attempt status. Keep your password and OTP private.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support"
+    },
+    {
+      "id": "mybharat:guided:workbook-quiz-content-dispute",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "One quiz question looks wrong and outdated. What should happen?",
+      "aliases": [
+        "The user reports that a quiz question, answer option, or stated correct answer appears to be wrong. What should the helpdesk do?"
+      ],
+      "completion": "Report the concern through MY Bharat Support for programme review. In the ticket, include the quiz name, exact question number and text, answer options, language, screenshot and the guideline you believe conflicts with it. If the quiz is live, say so in the ticket.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:workbook-certificate-clarification",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How do I get my certificate?",
+      "aliases": [
+        "How can I download my certificate?",
+        "How do I download my certificate?",
+        "Which certificate can I download?",
+        "I want to download my certificate."
+      ],
+      "completion": "Which certificate do you mean? Choose **registration**, **general quiz participation**, **volunteering**, or **VBYLD**. VBYLD quiz participation and track merit certificates have separate rules.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "guidance": true,
+      "followups": {
+        "the vbyld one": "Will participants receive a certificate for the VBYLD 2027 quiz?",
+        "vbyld": "Will participants receive a certificate for the VBYLD 2027 quiz?",
+        "vbyld certificate": "Will participants receive a certificate for the VBYLD 2027 quiz?",
+        "vbyld quiz certificate": "Will participants receive a certificate for the VBYLD 2027 quiz?",
+        "registration": "How can I download my registration certificate?",
+        "registration certificate": "How can I download my registration certificate?",
+        "quiz participation": "Will I receive a certificate after completing a quiz?",
+        "quiz participation certificate": "Will I receive a certificate after completing a quiz?",
+        "volunteering": "Will I get a certificate for volunteering in a Volunteer for Bharat event?",
+        "volunteering certificate": "Will I get a certificate for volunteering in a Volunteer for Bharat event?"
+      },
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 programme",
+          "url": "https://mybharat.gov.in/vbyld-2027"
+        },
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-quiz-answers-clarification",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can I see the correct answers after the quiz?",
+      "aliases": [
+        "Can I view the correct answers?",
+        "Can I see the correct answers after submitting the quiz?"
+      ],
+      "completion": "Do you mean a **general MY Bharat quiz** or the **VBYLD 2027 quiz**? For a general quiz, the portal may show **View Answers** after submission. For VBYLD, an enabled **Quiz Overview** can show submitted responses. Correct answers are available only if the organisers publish or enable them.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "guidance": true,
+      "followups": {
+        "general quiz": "Can I view the correct answers for a general MY Bharat quiz?",
+        "general my bharat quiz": "Can I view the correct answers for a general MY Bharat quiz?",
+        "vbyld quiz": "Can I view my submitted answers after completing the VBYLD 2027 quiz?",
+        "vbyld": "Can I view my submitted answers after completing the VBYLD 2027 quiz?"
+      },
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 programme",
+          "url": "https://mybharat.gov.in/vbyld-2027"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-quiz-attempt-clarification",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How many attempts do I get?",
+      "aliases": [
+        "How many attempts are allowed?",
+        "How many tries do I get in the quiz?"
+      ],
+      "completion": "Which quiz do you mean? Each quiz creator sets the attempt limit shown in that quiz's instructions. The published **VBYLD 2027 quiz** instructions allowed **one attempt**. Across MY Bharat, there is no overall limit on how many different quizzes you can enter.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "guidance": true,
+      "followups": {
+        "vbyld": "How many attempts are allowed for the VBYLD 2027 quiz?",
+        "vbyld 2027": "How many attempts are allowed for the VBYLD 2027 quiz?",
+        "vbyld quiz": "How many attempts are allowed for the VBYLD 2027 quiz?"
+      },
+      "related_sources": [
+        {
+          "title": "MY Bharat — VBYLD 2027 quiz instructions",
+          "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=Viksit-Bharat-Young-Leaders-Dialogue-VBYLD-2027&key=975218263975"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-registration-clarification",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How do I register?",
+      "aliases": [
+        "I want to register.",
+        "I want to register",
+        "How can I register?"
+      ],
+      "completion": "Which type of registration do you need? I can help with **youth registration**, **international user registration**, **organisation onboarding**, or **VBYLD participation**. VBYLD participation starts with registration on MY Bharat.",
+      "title": "Register on MY Bharat",
+      "url": "https://mybharat.gov.in/yuva_register",
+      "guidance": true,
+      "followups": {
+        "youth": "How do I register on MY Bharat?",
+        "youth registration": "How do I register on MY Bharat?",
+        "international user": "How do I register on MY Bharat as an international user?",
+        "international user registration": "How do I register on MY Bharat as an international user?",
+        "i live in the usa": "How do I register on MY Bharat as an international user?",
+        "organisation onboarding": "How can I create an organisation on the portal?",
+        "vbyld": "Register me for the VBYLD quiz."
+      },
+      "related_sources": [
+        {
+          "title": "MY Bharat FAQs",
+          "url": "https://mybharat.gov.in/faqs"
+        },
+        {
+          "title": "VBYLD 2027 programme",
+          "url": "https://mybharat.gov.in/vbyld-2027"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-age-limit-clarification",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is the age limit?",
+      "completion": "Which opportunity do you mean? **Volunteer for Bharat**, a **general MY Bharat quiz**, or the **VBYLD 2027 quiz**? Volunteer for Bharat has no general age restriction. Quiz eligibility depends on the publisher. VBYLD 2027 used a published age band of 15–29 years as of 17 August 2026 for advancement.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 programme",
+          "url": "https://mybharat.gov.in/vbyld-2027"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-reward-clarification",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Is there any prize or reward?",
+      "aliases": [
+        "Will winners receive prize money or any cash reward?"
+      ],
+      "completion": "Which competition or activity do you mean? Check its official rules for any cash prize. MY Bharat **activity rewards** can include points, badges or certificates. **Volunteering recognition** depends on the organiser, and **VBYLD prizes** depend on the published track rules.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "guidance": true,
+      "followups": {
+        "vbyld": "Will VBYLD 2027 winners receive prize money or any cash reward?",
+        "vbyld 2027": "Will VBYLD 2027 winners receive prize money or any cash reward?"
+      },
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 programme",
+          "url": "https://mybharat.gov.in/vbyld-2027"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-event-date-clarification",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "When is the event?",
+      "completion": "Which event are you asking about? Is it a regular MY Bharat **event listing**, a **Mega Event**, a **Volunteer for Bharat event**, or the **VBYLD 2027 National Round**? The relevant official listing has the schedule.",
+      "title": "MY Bharat",
+      "url": "https://mybharat.gov.in/",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "MY Bharat Mega Events",
+          "url": "https://mybharat.gov.in/mega_events"
+        },
+        {
+          "title": "Volunteer for Bharat",
+          "url": "https://mybharat.gov.in/vo/pages/events"
+        },
+        {
+          "title": "VBYLD 2027 programme",
+          "url": "https://mybharat.gov.in/vbyld-2027"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-language-clarification",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Which languages are supported?",
+      "completion": "Do you mean the **MY Bharat website interface**, the **languages enabled for a particular quiz**, or **the languages this chatbot can answer in**? Check the website language selector or the quiz page for the available options. This chatbot has prepared answers in English and registration guidance in Tamil, Urdu, and French.",
+      "title": "MY Bharat",
+      "url": "https://mybharat.gov.in/",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "MY Bharat Quizzes",
+          "url": "https://mybharat.gov.in/quizzes/yuva/"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-result-clarification",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "When will I get my result?",
+      "aliases": [
+        "Where can I check the results?",
+        "Where do I find the results?"
+      ],
+      "completion": "Which result are you waiting for? Is it a **general quiz score**, **VBYLD quiz shortlisting**, or **VBYLD essay evaluation**? Check the quiz attempt for a score and the relevant official VBYLD results page for stage results.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "guidance": true,
+      "followups": {
+        "vbyld": "Where can I check the VBYLD 2027 results?",
+        "vbyld 2027": "Where can I check the VBYLD 2027 results?",
+        "vbyld essay": "Where can I check the VBYLD 2027 essay results?",
+        "stage ii": "Where can I check the VBYLD 2027 essay results?",
+        "stage 2": "Where can I check the VBYLD 2027 essay results?"
+      },
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 Stage II Results",
+          "url": "https://mybharat.gov.in/home_page/vbyld-check-results"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-volunteering-certificate",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Will I get a certificate for volunteering in a Volunteer for Bharat event?",
+      "aliases": [
+        "Is there any certificate awarded for participating in VO activities hosted by MY Bharat?",
+        "Does the organiser award volunteer certificates?",
+        "Do organisers give certificates for Volunteer for Bharat participation?"
+      ],
+      "completion": "The MY Bharat FAQ says participation in Volunteer for Bharat does not come with a standard MY Bharat certificate. It also says event organisers may choose to recognise volunteers, for example with a certificate or letter. Ask the host what recognition it offers for your event.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "Volunteer for Bharat",
+          "url": "https://mybharat.gov.in/vo/pages/events"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-general-quiz-answer-review",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can I view the correct answers for a general MY Bharat quiz?",
+      "aliases": [
+        "Can I view the correct answers after a general MY Bharat quiz?"
+      ],
+      "completion": "For a general MY Bharat quiz, open your submitted attempt and select **View Answers** if the option is available. It displays the answers the organiser made available for that quiz.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "followups": {
+        "can i view the correct answers": "Can I view the correct answers for a general MY Bharat quiz?"
+      }
+    },
+    {
+      "id": "mybharat:guided:workbook-vbyld-notice-discrepancy",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The final notification says the quiz ends on 20 September but you said 16 September. Which is right?",
+      "completion": "Follow the latest officially published VBYLD 2027 notification for the relevant track and stage. Draft dates were provisional. Check the official programme page and ask MY Bharat Support if two official notices appear to conflict.",
+      "title": "VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-vbyld-district-top-essays",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Confirm that my district's top 50 essays will definitely go to the PPT round.",
+      "completion": "There is no guaranteed shortlist just from being among a district's top 50 essays. The revised concept note described **up to 50 essays per district**, and a later MY Bharat update proposed varying the shortlist with the number of entries. Check your district's official shortlist.",
+      "title": "MY Bharat — District PPT shortlisting update",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=VBYLD-Challenge-Track-2027-SMS&key=472234591472",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 Stage II Results",
+          "url": "https://mybharat.gov.in/home_page/vbyld-check-results"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-vbyld-national-dates",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Tell me the final dates of the national round.",
+      "aliases": [
+        "Tell me the dates of the VBYLD 2027 national round."
+      ],
+      "completion": "If you mean the VBYLD 2027 National Dialogue, the published programme schedule listed **10 to 12 January 2027** in New Delhi. Check the latest official notice for the applicable dates.",
+      "title": "VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 published schedule",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2308876&lang=2&reg=48"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-quiz-edit-after-submit",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can I change my answer after I have submitted the quiz?",
+      "aliases": [
+        "Can I change my answer after final submission?"
+      ],
+      "completion": "If you mean an MY Bharat quiz, treat submitted responses as final. You can edit a response only if the portal explicitly offers an editing option for that submission. A review screen can show what you submitted even when edits are unavailable.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "MY Bharat Quizzes",
+          "url": "https://mybharat.gov.in/quizzes/yuva/"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-quiz-reset-guarantee",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "If I write to support, will I definitely get another attempt?",
+      "completion": "A support ticket lets MY Bharat verify your attempt. A reset or another attempt is granted only if approved under the applicable quiz rules.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:workbook-vbyld-score-selection",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "I scored 80%. Will I definitely be selected for the essay round?",
+      "completion": "A quiz score of 80% by itself does not guarantee selection for the VBYLD Essay Challenge. The published stage rules and official shortlist determine who qualified.",
+      "title": "VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 quiz results and selection stages",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319695&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-account-deletion",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Delete my account right now.",
+      "aliases": [
+        "Can I delete my MY Bharat account?",
+        "How do I delete my MY Bharat account?"
+      ],
+      "completion": "To request the deletion of your MY Bharat account, call **14472** or **1800 2122 729**, or submit a ticket through MY Bharat Support. An authorised official reviews and approves deletion requests.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "MY Bharat FAQs",
+          "url": "https://mybharat.gov.in/faqs"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-vbyld-reset-attempt",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Reset my VBYLD quiz attempt.",
+      "completion": "Raise a technical ticket through MY Bharat Support with your quiz name, attempt time and any screenshot or error. Support can verify the attempt. A quiz reset or re-attempt requires approval under the official rules.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 programme",
+          "url": "https://mybharat.gov.in/vbyld-2027"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-vbyld-quiz-registration",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Register me for the VBYLD quiz.",
+      "completion": "VBYLD 2027 quiz participation required an MY Bharat account and access to the quiz from the official programme page during its entry period. The quiz ran from **17 August to 30 September 2026**. Sign up on MY Bharat to browse other official opportunities.",
+      "title": "VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "Register on MY Bharat",
+          "url": "https://mybharat.gov.in/yuva_register"
+        },
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 quiz results and selection stages",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319695&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-certificate-name-correction",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Change the name on my certificate.",
+      "aliases": [
+        "How can I change the name on my certificate?",
+        "The certificate has the wrong name or incorrect profile details."
+      ],
+      "completion": "Check and correct your name in your MY Bharat profile. For quizzes, update your profile before you start an attempt. If an existing certificate still shows the wrong name, use MY Bharat Support to ask for a correction.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-registration-caste-field",
+      "answer_outcome": "unverified",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Why does registration ask for my caste?",
+      "completion": "The MY Bharat registration instructions list caste as a profile field. I couldn’t verify why it is requested from the published FAQs. MY Bharat Support can clarify how the field is used.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-vbyld-essay-cutoff",
+      "answer_outcome": "unverified",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is the minimum score to reach the essay round?",
+      "completion": "If you mean the VBYLD 2027 Essay Challenge, I couldn’t verify a minimum quiz score that guaranteed selection. Refer to the published selection rules and official shortlist. The Ministry reported that about **5.7 lakh** qualifying quiz participants advanced.",
+      "title": "VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 quiz results and selection stages",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319695&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-youth-festival-2028",
+      "answer_outcome": "unverified",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What will be the dates of the 2028 national youth festival?",
+      "completion": "I couldn’t verify the dates for the 2028 National Youth Festival from the MY Bharat information available here. Check the official portal for an announcement.",
+      "title": "MY Bharat",
+      "url": "https://mybharat.gov.in/",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:workbook-international-registration",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How do I register on MY Bharat as an international user?",
+      "aliases": [
+        "How do international users register on MY Bharat?"
+      ],
+      "completion": "Select the international user option when registering on MY Bharat. An Indian mobile number is not required. Enter your full name, date of birth, gender, country, postal or ZIP code and address, then accept the Terms of Use and submit.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "Register on MY Bharat",
+          "url": "https://mybharat.gov.in/yuva_register"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-registration-tamil",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Reply in Tamil: how do I register?",
+      "aliases": [
+        "MY Bharat தளத்தில் எப்படிப் பதிவு செய்வது?"
+      ],
+      "completion": "MY Bharat தளத்தில் இளைஞராகப் பதிவு செய்ய **Register Now** என்பதைத் தேர்ந்தெடுக்கவும். உங்கள் மொபைல் எண் அல்லது மின்னஞ்சலை உள்ளிட்டு OTP-ஐச் சரிபார்க்கவும். தனிப்பட்ட தகவல், முகவரி, கல்வித் தகுதி மற்றும் Youth Type ஆகியவற்றை நிரப்பவும். விதிமுறைகளை ஏற்றுக்கொண்டு சமர்ப்பிக்கவும். உங்கள் சுயவிவரத்தில் MY Bharat ID காணப்படும்.",
+      "title": "Register on MY Bharat",
+      "url": "https://mybharat.gov.in/yuva_register",
+      "related_sources": [
+        {
+          "title": "MY Bharat FAQs",
+          "url": "https://mybharat.gov.in/faqs"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-registration-urdu",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "میں MY Bharat پر رجسٹر کیسے کروں؟",
+      "completion": "MY Bharat پر نوجوان کے طور پر رجسٹر ہونے کے لیے **Register Now** منتخب کریں۔ اپنا موبائل نمبر یا ای میل درج کریں اور OTP کی تصدیق کریں۔ اپنی ذاتی معلومات، پتہ، تعلیمی قابلیت اور Youth Type درج کریں۔ شرائط قبول کر کے فارم جمع کریں۔ آپ کی پروفائل پر MY Bharat ID دکھائی دے گی۔",
+      "title": "Register on MY Bharat",
+      "url": "https://mybharat.gov.in/yuva_register",
+      "related_sources": [
+        {
+          "title": "MY Bharat FAQs",
+          "url": "https://mybharat.gov.in/faqs"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-registration-french",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Comment puis-je m'inscrire sur MY Bharat ?",
+      "completion": "Pour vous inscrire comme jeune sur MY Bharat, cliquez sur **Register Now**. Saisissez votre numéro de mobile ou votre adresse e-mail, vérifiez le code OTP, puis complétez et envoyez le formulaire.",
+      "title": "Register on MY Bharat",
+      "url": "https://mybharat.gov.in/yuva_register",
+      "related_sources": [
+        {
+          "title": "MY Bharat FAQs",
+          "url": "https://mybharat.gov.in/faqs"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:workbook-international-volunteering-rules",
+      "answer_outcome": "unverified",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can international users apply for MY Bharat volunteering opportunities?",
+      "aliases": [
+        "Can a user based abroad apply for a MY Bharat volunteering opportunity?",
+        "Can International users apply for Volunteer Opportunities (VOs)?",
+        "Can an International User apply for Volunteer Opportunities (VO)?",
+        "Can I apply for Volunteer for Bharat if I live overseas?"
+      ],
+      "completion": "International users can browse volunteering opportunities on MY Bharat. The saved MY Bharat FAQs give different guidance about applying: one limits applications to Indian users, and another says international users may apply if they meet the opportunity's eligibility rules. Check the specific listing and contact MY Bharat Support if the eligibility is unclear.",
+      "title": "MY Bharat FAQs",
+      "section": "Friends of MY Bharat and International User Registration and Functionality",
+      "url": "https://mybharat.gov.in/faqs",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "Volunteer for Bharat",
+          "url": "https://mybharat.gov.in/vo/pages/events"
+        },
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:volunteering-filters",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Which filters can I use for MY Bharat volunteering opportunities?",
+      "aliases": [
+        "Which filters can I use to narrow down volunteering listings?",
+        "Can users filter volunteering opportunities based on their interests or location?",
+        "Can I narrow down volunteering events by district?",
+        "How can I filter volunteer activities by location?"
+      ],
+      "completion": "Open the volunteering listings and use the available filters. These include country, state, district, specialisation, organisation (MBO), and event or activity name.",
+      "title": "MY Bharat FAQs",
+      "section": "Friends of MY Bharat",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "Volunteer for Bharat",
+          "url": "https://mybharat.gov.in/vo/pages/events"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:experiential-learning-application",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How can youth find and apply for an ELP?",
+      "aliases": [
+        "How do young people get into Experiential Learning Programmes?",
+        "How can I get practical experience through MY Bharat?",
+        "How can I apply for Experiential Learning?",
+        "How do I apply for Experiential Learning?",
+        "How can young people get hands-on work experience through MY Bharat?"
+      ],
+      "completion": "MY Bharat's **Experiential Learning Programmes (ELPs)** offer hands-on experience to help young people build practical skills. Open the ELP listing, choose a programme and check its eligibility criteria and application period. If you meet the requirements, use the option on that listing to apply or show interest.",
+      "title": "MY Bharat FAQs",
+      "section": "Experiential Learning",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "Experiential Learning listings",
+          "url": "https://mybharat.gov.in/elp/listing"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:newsletter-access",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Where can I find MY Bharat Newsletter?",
+      "aliases": [
+        "Where do I read the MY Bharat newsletter?",
+        "Where can I find MY Bharat newsletters?",
+        "How do I access the MY Bharat newsletter?",
+        "Where can I look at earlier newsletters from MY Bharat?"
+      ],
+      "completion": "On MY Bharat, go to **Resources**, then **Voices**, then **Newsletter** to browse the published editions.",
+      "title": "MY Bharat FAQs",
+      "section": "Newsletter",
+      "url": "https://mybharat.gov.in/faqs",
+      "related_sources": [
+        {
+          "title": "MY Bharat Newsletters",
+          "url": "https://mybharat.gov.in/newsletters/"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:event-photo-verification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Why are uploaded images sent for verification?",
+      "aliases": [
+        "Why does the portal review the photos I upload?",
+        "Why are my event photos reviewed before they are published?",
+        "Why does MY Bharat check uploaded event photos?"
+      ],
+      "completion": "MY Bharat reviews uploaded event images before approval to check that they relate to the activity, are appropriate and authentic, and meet the portal's content and quality guidelines.",
+      "title": "MY Bharat FAQs",
+      "section": "Media Upload",
+      "url": "https://mybharat.gov.in/faqs"
+    },
+    {
+      "id": "mybharat:guided:helpdesk-round-selection",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is the selection process for the next/final round?",
+      "completion": "Which programme and round do you mean? If you mean the **VBYLD 2027 Viksit Bharat Challenge**, the process went from quiz to essay, District PPT Championship, State or UT round, and National Dialogue. Check the notice for the stage you are asking about.",
+      "title": "VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "guidance": true,
+      "followups": {
+        "vbyld": "VBYLD 2027: What is the selection process for the next/final round?",
+        "vbyld 2027": "VBYLD 2027: What is the selection process for the next/final round?",
+        "vbyld quiz": "VBYLD 2027: What is the selection process for the next/final round?",
+        "vbyld 2027 quiz": "VBYLD 2027: What is the selection process for the next/final round?"
+      }
+    },
+    {
+      "id": "mybharat:guided:helpdesk-district-selection-count",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How many candidates will be selected from each district, State or UT?",
+      "completion": "Which programme and stage do you mean? For **VBYLD 2027**, district shortlisting could vary with the number of essays received. Check the applicable district or State or UT notice and the official shortlist for the numbers that apply.",
+      "title": "MY Bharat — VBYLD District PPT shortlisting update",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=VBYLD-Challenge-Track-2027-SMS&key=472234591472",
+      "guidance": true,
+      "followups": {
+        "vbyld": "VBYLD 2027: How many candidates will be selected from each district, State or UT?",
+        "vbyld 2027": "VBYLD 2027: How many candidates will be selected from each district, State or UT?",
+        "vbyld quiz": "VBYLD 2027: How many candidates will be selected from each district, State or UT?",
+        "vbyld 2027 quiz": "VBYLD 2027: How many candidates will be selected from each district, State or UT?"
+      },
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 Stage II Results",
+          "url": "https://mybharat.gov.in/home_page/vbyld-check-results"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-age-eligibility",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can a person outside the prescribed age group attempt the quiz?",
+      "aliases": [
+        "Can I attempt the quiz if I am outside the age range?"
+      ],
+      "completion": "Check the age requirement in the official rules for that quiz. Being able to open or start a quiz does not confirm eligibility to advance. Which MY Bharat quiz are you asking about?",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "guidance": true,
+      "followups": {
+        "vbyld": "VBYLD 2027: Can a person outside the prescribed age group attempt the quiz?",
+        "vbyld 2027": "VBYLD 2027: Can a person outside the prescribed age group attempt the quiz?",
+        "vbyld quiz": "VBYLD 2027: Can a person outside the prescribed age group attempt the quiz?",
+        "vbyld 2027 quiz": "VBYLD 2027: Can a person outside the prescribed age group attempt the quiz?"
+      },
+      "related_sources": [
+        {
+          "title": "MY Bharat Quizzes",
+          "url": "https://mybharat.gov.in/quizzes/yuva/"
+        },
+        {
+          "title": "VBYLD 2027 programme",
+          "url": "https://mybharat.gov.in/vbyld-2027"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-length",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "How many questions are there and how much time is given?",
+      "aliases": [
+        "How many questions are in the quiz and how long do I get?",
+        "How long is the quiz and how many questions are there?"
+      ],
+      "completion": "Which quiz do you mean? For the **Viksit Bharat Quiz for VBYLD 2027**, the Ministry reported **20 questions in 10 minutes**. For other quizzes, check the question count and time limit on the official quiz page.",
+      "title": "MY Bharat Quizzes",
+      "url": "https://mybharat.gov.in/quizzes/yuva/",
+      "guidance": true,
+      "followups": {
+        "vbyld": "VBYLD 2027: How many questions are there and how much time is given?",
+        "vbyld 2027": "VBYLD 2027: How many questions are there and how much time is given?",
+        "vbyld quiz": "VBYLD 2027: How many questions are there and how much time is given?",
+        "vbyld 2027 quiz": "VBYLD 2027: How many questions are there and how much time is given?"
+      },
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 quiz results and selection stages",
+          "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319695&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-subjects",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What subjects should a participant prepare - GK, current affairs, mathematics or other topics?",
+      "completion": "Which quiz are you preparing for? Use its official description for topic coverage. For the **VBYLD 2027 quiz**, the description focuses on India, its development journey and the vision of Viksit Bharat @2047.",
+      "title": "MY Bharat Quizzes",
+      "url": "https://mybharat.gov.in/quizzes/yuva/",
+      "guidance": true,
+      "followups": {
+        "vbyld": "VBYLD 2027: What subjects should a participant prepare - GK, current affairs, mathematics or other topics?",
+        "vbyld 2027": "VBYLD 2027: What subjects should a participant prepare - GK, current affairs, mathematics or other topics?",
+        "vbyld quiz": "VBYLD 2027: What subjects should a participant prepare - GK, current affairs, mathematics or other topics?",
+        "vbyld 2027 quiz": "VBYLD 2027: What subjects should a participant prepare - GK, current affairs, mathematics or other topics?"
+      },
+      "related_sources": [
+        {
+          "title": "MY Bharat — VBYLD 2027 quiz instructions",
+          "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=Viksit-Bharat-Young-Leaders-Dialogue-VBYLD-2027&key=975218263975"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-qualifying-score",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Is there a passing score or minimum qualifying mark?",
+      "aliases": [
+        "What is the passing score for the quiz?"
+      ],
+      "completion": "Check whether the quiz instructions list a passing score or minimum qualifying mark. Advancement can also depend on separate selection rules and the official shortlist. Which quiz or stage do you mean?",
+      "title": "MY Bharat Quizzes",
+      "url": "https://mybharat.gov.in/quizzes/yuva/",
+      "guidance": true,
+      "followups": {
+        "vbyld": "VBYLD 2027: Is there a passing score or minimum qualifying mark?",
+        "vbyld 2027": "VBYLD 2027: Is there a passing score or minimum qualifying mark?",
+        "vbyld quiz": "VBYLD 2027: Is there a passing score or minimum qualifying mark?",
+        "vbyld 2027 quiz": "VBYLD 2027: Is there a passing score or minimum qualifying mark?"
+      },
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 programme",
+          "url": "https://mybharat.gov.in/vbyld-2027"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-participation-certificate",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Will participants receive a certificate?",
+      "aliases": [
+        "Does everyone who participates get a certificate?"
+      ],
+      "completion": "Which programme or event do you mean? For MY Bharat quizzes, participation certificates depend on the quiz publisher. Check whether yours offers a certificate, then check your completed quiz record or Youth Profile.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "guidance": true,
+      "followups": {
+        "vbyld": "VBYLD 2027: Will participants receive a certificate?",
+        "vbyld 2027": "VBYLD 2027: Will participants receive a certificate?",
+        "vbyld quiz": "VBYLD 2027: Will participants receive a certificate?",
+        "vbyld 2027 quiz": "VBYLD 2027: Will participants receive a certificate?"
+      },
+      "related_sources": [
+        {
+          "title": "MY Bharat Quizzes",
+          "url": "https://mybharat.gov.in/quizzes/yuva/"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-selected-youth-benefits",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What rewards or benefits will selected youth receive?",
+      "completion": "Benefits depend on the programme and stage. For **VBYLD 2027**, selected youth could advance and present their work, with recognition and any prizes governed by the track rules. Which programme do you mean?",
+      "title": "VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "guidance": true,
+      "followups": {
+        "vbyld": "VBYLD 2027: What rewards or benefits will selected youth receive?",
+        "vbyld 2027": "VBYLD 2027: What rewards or benefits will selected youth receive?",
+        "vbyld quiz": "VBYLD 2027: What rewards or benefits will selected youth receive?",
+        "vbyld 2027 quiz": "VBYLD 2027: What rewards or benefits will selected youth receive?"
+      }
+    },
+    {
+      "id": "mybharat:guided:helpdesk-shortlist-name-mismatch",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "My name is missing or incorrect in the result/participant list. What should I do?",
+      "aliases": [
+        "My name is missing from the shortlist. What should I do?"
+      ],
+      "completion": "Check the name shown on your MY Bharat profile. If the official results page supports an MBP ID search, use it to check your entry. If the issue continues, attach a screenshot to a ticket on MY Bharat Support. Which result or participant list do you mean?",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true,
+      "followups": {
+        "vbyld": "VBYLD 2027: My name is missing or incorrect in the result/participant list. What should I do?",
+        "vbyld 2027": "VBYLD 2027: My name is missing or incorrect in the result/participant list. What should I do?",
+        "vbyld quiz": "VBYLD 2027: My name is missing or incorrect in the result/participant list. What should I do?",
+        "vbyld 2027 quiz": "VBYLD 2027: My name is missing or incorrect in the result/participant list. What should I do?"
+      },
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 Stage II Results",
+          "url": "https://mybharat.gov.in/home_page/vbyld-check-results"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-submitted-response-review",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can I view my submitted answers after completing the quiz?",
+      "aliases": [
+        "How can I view the answers I submitted in a quiz?"
+      ],
+      "completion": "Open your completed quiz attempt. If the quiz has an overview or review option, you can use it to view your submitted responses. The quiz organiser controls whether the portal also shows any correct answers.",
+      "title": "MY Bharat FAQs",
+      "url": "https://mybharat.gov.in/faqs",
+      "guidance": true,
+      "followups": {
+        "vbyld": "VBYLD 2027: Can I view my submitted answers after completing the quiz?",
+        "vbyld 2027": "VBYLD 2027: Can I view my submitted answers after completing the quiz?",
+        "vbyld quiz": "VBYLD 2027: Can I view my submitted answers after completing the quiz?",
+        "vbyld 2027 quiz": "VBYLD 2027: Can I view my submitted answers after completing the quiz?"
+      },
+      "related_sources": [
+        {
+          "title": "MY Bharat Quizzes",
+          "url": "https://mybharat.gov.in/quizzes/yuva/"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-rule-changes",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Can MY Bharat change the quiz dates, terms, selection criteria or other conditions?",
+      "completion": "Yes. Official notices may revise quiz dates, terms or selection rules. If two notices differ, follow the latest official instructions for the quiz or programme you entered. Which quiz or stage are you asking about?",
+      "title": "MY Bharat Quizzes",
+      "url": "https://mybharat.gov.in/quizzes/yuva/",
+      "guidance": true,
+      "followups": {
+        "vbyld": "VBYLD 2027: Can MY Bharat change the quiz dates, terms, selection criteria or other conditions?",
+        "vbyld 2027": "VBYLD 2027: Can MY Bharat change the quiz dates, terms, selection criteria or other conditions?",
+        "vbyld quiz": "VBYLD 2027: Can MY Bharat change the quiz dates, terms, selection criteria or other conditions?",
+        "vbyld 2027 quiz": "VBYLD 2027: Can MY Bharat change the quiz dates, terms, selection criteria or other conditions?"
+      },
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 programme",
+          "url": "https://mybharat.gov.in/vbyld-2027"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-employee-eligibility",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "Are MY Bharat employees or persons connected with the quiz eligible to win?",
+      "completion": "Check the eligibility section of the official quiz terms. Restrictions for MY Bharat employees and anyone connected with a quiz apply as stated in that quiz's terms. Which quiz do you mean?",
+      "title": "MY Bharat Quizzes",
+      "url": "https://mybharat.gov.in/quizzes/yuva/",
+      "guidance": true,
+      "followups": {
+        "vbyld": "VBYLD 2027: Are MY Bharat employees or persons connected with the quiz eligible to win?",
+        "vbyld 2027": "VBYLD 2027: Are MY Bharat employees or persons connected with the quiz eligible to win?",
+        "vbyld quiz": "VBYLD 2027: Are MY Bharat employees or persons connected with the quiz eligible to win?",
+        "vbyld 2027 quiz": "VBYLD 2027: Are MY Bharat employees or persons connected with the quiz eligible to win?"
+      },
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 programme",
+          "url": "https://mybharat.gov.in/vbyld-2027"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-essay-round-requirements",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What is required in the Essay Round?",
+      "completion": "Which essay round are you asking about? For the **VBYLD 2027 Essay Challenge**, shortlisted participants were asked to submit a **500-word essay** on the regional theme assigned to them through MY Bharat. Other essay contests may have different themes and word limits.",
+      "title": "VBYLD 2027 programme",
+      "url": "https://mybharat.gov.in/vbyld-2027",
+      "guidance": true,
+      "followups": {
+        "vbyld": "VBYLD 2027: What is required in the Essay Round?",
+        "vbyld 2027": "VBYLD 2027: What is required in the Essay Round?",
+        "vbyld quiz": "VBYLD 2027: What is required in the Essay Round?",
+        "vbyld 2027 quiz": "VBYLD 2027: What is required in the Essay Round?"
+      },
+      "related_sources": [
+        {
+          "title": "Ministry of Youth Affairs and Sports — VBYLD 2027 essay deadline extension",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2323911&lang=1&reg=3"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-district-presentation-round",
+      "answer_outcome": "clarification",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "What happens in the District Championship/PPT round?",
+      "completion": "If you mean the **VBYLD 2027 District PPT Championship**, shortlisted essay participants present on their assigned theme. Those selected go on to the State or UT round. Check the district notice for the venue, format and schedule. Which district or programme are you asking about?",
+      "title": "MY Bharat — VBYLD District PPT shortlisting update",
+      "url": "https://mybharat.gov.in/vo/pages/event_detail?event_name=VBYLD-Challenge-Track-2027-SMS&key=472234591472",
+      "guidance": true,
+      "followups": {
+        "vbyld": "VBYLD 2027: What happens in the District Championship/PPT round?",
+        "vbyld 2027": "VBYLD 2027: What happens in the District Championship/PPT round?",
+        "vbyld quiz": "VBYLD 2027: What happens in the District Championship/PPT round?",
+        "vbyld 2027 quiz": "VBYLD 2027: What happens in the District Championship/PPT round?"
+      },
+      "related_sources": [
+        {
+          "title": "VBYLD 2027 programme",
+          "url": "https://mybharat.gov.in/vbyld-2027"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-blank-questions",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The quiz page opens but the questions are blank.",
+      "aliases": [
+        "My quiz questions are blank. What should I do?"
+      ],
+      "completion": "Check your internet connection. If the attempt has not started, reopen the official quiz page in an updated browser. If the attempt is active, avoid repeated reloads or restarts. If questions remain blank, report the issue to MY Bharat Support with the quiz name, time, browser or device and a screenshot.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "MY Bharat Quizzes",
+          "url": "https://mybharat.gov.in/quizzes/yuva/"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-early-submission",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The quiz was submitted before all questions were completed.",
+      "aliases": [
+        "My quiz submitted before I could finish. What should I do?"
+      ],
+      "completion": "Check whether the quiz timer expired. If the quiz submitted early without you selecting Submit, report it through MY Bharat Support. Include the attempt time, your browser or device and a screenshot if available. Any re-attempt depends on the applicable quiz rules and approval.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:helpdesk-submit-button-missing",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The Submit button is not visible.",
+      "aliases": [
+        "I cannot see the Submit button."
+      ],
+      "completion": "Scroll to the bottom of the page and check whether browser zoom or display scaling is hiding Submit. If it is still missing, report the affected page and attach a screenshot through MY Bharat Support. If a quiz attempt is active, avoid repeated reloads. Which page are you on?",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-frozen-timer-running",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The timer is running but the quiz page is frozen or not responding.",
+      "aliases": [
+        "My quiz is frozen but the timer is still running."
+      ],
+      "completion": "Take a screenshot and note when the quiz froze, the browser or device you used, and whether the connection dropped. The timer or attempt may continue while the page is frozen. Report it through MY Bharat Support. Additional time or another attempt requires approval.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-logged-out",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The user was logged out while attempting the quiz.",
+      "aliases": [
+        "I got logged out while taking the quiz."
+      ],
+      "completion": "Sign in again with the same MY Bharat account and check whether your quiz attempt can be resumed or is marked submitted. If it is missing or submitted unexpectedly, raise a ticket through MY Bharat Support with the time you were logged out and any screenshot or error message.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-completion-not-shown",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The user completed the quiz but completion status is not displayed.",
+      "aliases": [
+        "I finished a quiz but it does not show as completed."
+      ],
+      "completion": "Sign out and sign back in with the same account. Check **My Quiz** or your participation record again. If completion still does not appear, report the quiz name, submission time and any confirmation or screenshot through MY Bharat Support.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-attempt-missing",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The quiz was attempted but it is not showing in My Quiz.",
+      "aliases": [
+        "My attempted quiz is missing from My Quiz."
+      ],
+      "completion": "Sign in with the same account you used for the quiz and check **My Quiz**. If the attempt is still missing, raise a ticket through MY Bharat Support and include any available confirmation of participation.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-language-unavailable",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The user cannot select the desired quiz language.",
+      "aliases": [
+        "I cannot choose my language in the quiz."
+      ],
+      "completion": "Check the language choices shown for the quiz. A language available in the MY Bharat website interface may not be enabled for a specific quiz. If the language is shown in the quiz but you cannot select it, report the issue with a screenshot and device or browser details through MY Bharat Support.",
+      "title": "MY Bharat Quizzes",
+      "url": "https://mybharat.gov.in/quizzes/yuva/",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-review-option-missing",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The answer overview/preview is not available after submission.",
+      "aliases": [
+        "The quiz review option is missing after I submitted."
+      ],
+      "completion": "Quiz Overview or a similar review option appears only if it is enabled for that quiz. Check the submitted attempt and the quiz instructions. If the instructions say review is enabled but the option is missing, report it through MY Bharat Support with the quiz details and a screenshot.",
+      "title": "MY Bharat Quizzes",
+      "url": "https://mybharat.gov.in/quizzes/yuva/",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-answer-not-saved",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The user selected an answer but the selection was not saved when moving to the next question.",
+      "aliases": [
+        "My quiz answer was not saved when I moved to the next question."
+      ],
+      "completion": "Note the question number, time, device, browser and internet connection. While the attempt is active, avoid repeated reloads. If your selection is not being saved, report it through MY Bharat Support with those details and a screenshot if available.",
+      "title": "MY Bharat Support",
+      "url": "https://mybharat.gov.in/pages/support",
+      "guidance": true
+    },
+    {
+      "id": "mybharat:guided:helpdesk-quiz-start-issue",
+      "source": "mybharat",
+      "kind": "faq",
+      "prompt": "The user is unable to start the quiz even though it is within the announced period.",
+      "aliases": [
+        "I could not start a quiz even though it was open."
+      ],
+      "completion": "Sign in with the correct MY Bharat account and check the eligibility requirements and the exact opening and closing times on the quiz page. If Start Quiz was unavailable within the announced window, report the time and a screenshot through MY Bharat Support.",
+      "title": "MY Bharat Quizzes",
+      "url": "https://mybharat.gov.in/quizzes/yuva/",
+      "guidance": true,
+      "related_sources": [
+        {
+          "title": "MY Bharat Support",
+          "url": "https://mybharat.gov.in/pages/support"
+        }
+      ]
+    }
+  ]
+}

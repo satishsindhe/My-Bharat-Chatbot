@@ -1,0 +1,35 @@
+services:
+  # Build base image first: docker compose build base
+  base:
+    build:
+      context: .
+      dockerfile: Dockerfile.base
+    image: digi-chatbot-base:latest
+    profiles:
+      - build-base
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.local
+      args:
+        BASE_IMAGE: digi-chatbot-base:latest
+    image: digi-chatbot:local
+    container_name: digi_chatbot_backend_local
+    volumes:
+      - ./data:/app/data        # persist data between runs
+      - ./src_code:/app/src_code  # hot reload for development
+      - ./model:/app/model      # mount models at runtime (not in image)
+    ports:
+      - "80:80"
+    environment:
+      - FASTAPI_HOST=0.0.0.0
+      - FASTAPI_PORT=8010
+      - DEBUG_MODE=true
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:80/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 120s

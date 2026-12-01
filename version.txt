@@ -1,0 +1,21 @@
+DigiLocker AI Chatbot
+Version: 1.0.0
+Release Date: February 2026
+
+Description:
+RAG-based FAQ assistant for DigiLocker services powered by Phi-3 LLM and FAISS vector search.
+
+Features:
+- Real-time streaming responses via WebSocket
+- Instant answers for document queries (PAN, DL, RC, Aadhaar)
+- 109 curated FAQ entries with semantic search
+- Modern chat UI with typing effects
+
+Tech Stack:
+- Backend: FastAPI, Python 3.13
+- LLM: Phi-3-mini-4k-instruct (GGUF)
+- Embeddings: all-MiniLM-L6-v2
+- Vector Store: FAISS
+
+Developer: Anuj Kumar
+Designation: Backend Developer

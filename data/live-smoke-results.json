@@ -1,0 +1,67 @@
+{
+  "health": {
+    "status": "healthy",
+    "embedding_backend": "semantic",
+    "embedding_model": "/workspace/scratch/f4df7dbda643/project/digi-chatbot/src_code/model/all-MiniLM-L6-v2",
+    "generation": "stored_answers_and_source_extracts",
+    "storage": "RAM",
+    "sources": {
+      "digilocker": 233,
+      "mybharat": 359
+    },
+    "mybharat_fetched_at": "2026-11-25T17:15:06.265409+00:00",
+    "digilocker_csv_sha256": "d88d19d3b115ed89b670246afde1ce8679b45d24a7d7b293e3edb78d670dc660"
+  },
+  "checks": [
+    {
+      "question": "What is DigiLocker and what are its main features?",
+      "source": "digilocker",
+      "mode": "stored_answer",
+      "response": "DigiLocker is a digital document wallet issued by the Government of India. Its main features include: secure storage of government-issued documents, access to digital documents from partner institutions, eSign facility, and sharing of digitally signed documents.",
+      "score": 1.0
+    },
+    {
+      "question": "How can I register on MY Bharat Platform?",
+      "source": "mybharat",
+      "mode": "stored_answer",
+      "response": "Go to mybharat.gov.in and click \u201cRegister Now.\u201d Enter your mobile number or email, click \u201cGet OTP,\u201d enter the 6-digit OTP, and click \u201cVerify OTP\u201d. Set up your account by entering full name, date of birth, gender and caste. Fill in location details i.e. Select state, district, area type (Urban/Rural), local body, and enter pincode Add Educational &amp; Youth Details: Choose Youth Type (NSS, NCC, MY Bharat, BSG, Others), highest qualification, mention sports talent (if any) Accept Terms &amp; Conditions and click \u201cSubmit\u201d. Registration Complete! After submitting the form, your MY Bharat profile is created. You will receive a unique MY Bharat ID, visible on the left panel of your profile page. You can now explore the platform, apply for opportunities, submit tasks, update your profile, set password, download certificates, etc. Click here to visit MY Bharat portal https://mybharat.gov.in/ Registration Link https://mybharat.gov.in/yuva_register\n\nSource: <a href=\"https://mybharat.gov.in/\" target=\"_blank\" rel=\"noopener noreferrer\">https://mybharat.gov.in/</a>",
+      "score": 1.0
+    },
+    {
+      "question": "What can I do after registration?",
+      "source": "mybharat",
+      "mode": "stored_answer",
+      "response": "Once registered, you can:\n\u2022 Explore and apply for Experiential Learning Program (ELPs) and Volunteer for Bharat Events\n\u2022 Create a CV using the free CV Builder\n\u2022 View/download certificates from your profile\n\u2022 Update your profile by adding or modifying the required details.\n\u2022 Make your profile public and share it with others.\n\u2022 Become a mentor or mentee.\n\u2022 Participate in quizzes, essay writing, and other competitions.\n\u2022 Access portals such as National Career Service (NCS) and e-Shram through MY Bharat\n\u2022 Create or Join Organization\n\nSource: <a href=\"https://mybharat.gov.in/faqs\" target=\"_blank\" rel=\"noopener noreferrer\">https://mybharat.gov.in/faqs</a>",
+      "score": 1.0
+    },
+    {
+      "question": "What is volunteering on MY Bharat?",
+      "source": "mybharat",
+      "mode": "stored_answer",
+      "response": "&quot;Volunteer for Bharat&quot; refers to events organized at regional and national levels by Government, Knowledge Institutions, For-Profit, and Not-for-Profit Organizations under the Ministry of Youth Affairs and Sports. MY Bharat encourages youth to expand their networks by connecting with peers and participating in these short duration events. This program offers opportunities for youth to volunteer, attend, and engage in events at district, state, and national levels, fostering personal and professional growth.\nTo learn more about Volunteer for Bharat, click here [https://mybharat.gov.in/pages/events](https://mybharat.gov.in/pages/events)\n\nSource: <a href=\"https://mybharat.gov.in/faqs\" target=\"_blank\" rel=\"noopener noreferrer\">https://mybharat.gov.in/faqs</a>",
+      "score": 0.7495619058609009
+    },
+    {
+      "question": "How do I create an account on MY Bharat?",
+      "source": "mybharat",
+      "mode": "stored_answer",
+      "response": "Here are the steps to follow:\nGo to mybharat.gov.in and click &quot;Register Now.&quot;\nEnter your mobile number or email, click &quot;Get OTP,&quot; enter the 6-digit OTP, and click &quot;Verify OTP&quot;.\nSet up your account by entering full name, date of birth, gender and caste.\nFill in location details i.e. Select state, district, area type (Urban/Rural), local body, and enter pincode\nAdd Educational &amp; Youth Details: Choose Youth Type (NSS, NCC, MY Bharat, BSG, Others), highest qualification, mention sports talent (if any)\nAccept Terms &amp; Conditions and click &quot;Submit&quot;. Registration Complete!\n**After** submitting the form, your MY Bharat profile is created. You will receive a unique **MY Bharat ID**, visible on the left panel of your profile page. You can now explore the platform, apply for opportunities, submit tasks, update your profile, set password, download certificates, etc.\nClick here to visit MY Bharat portal [https://mybharat.gov.in/](https://mybharat.gov.in/)\nRegistration Link [https://mybharat.gov.in/yuva_register](https://mybharat.gov.in/yuva_register)\n\nSource: <a href=\"https://mybharat.gov.in/faqs\" target=\"_blank\" rel=\"noopener noreferrer\">https://mybharat.gov.in/faqs</a>",
+      "score": 0.7479432225227356
+    },
+    {
+      "question": "What is my application status on MY Bharat?",
+      "source": "mybharat",
+      "mode": "guidance",
+      "response": "Personal application and ticket status will be available in a later phase. Please use the official MY Bharat portal for now.",
+      "score": null
+    },
+    {
+      "question": "What is the capital of France?",
+      "source": "mybharat",
+      "mode": "guidance",
+      "response": "I could not verify an answer in the indexed MY Bharat content. Please rephrase or check the official portal.",
+      "score": null
+    }
+  ],
+  "websocket": "passed"
+}

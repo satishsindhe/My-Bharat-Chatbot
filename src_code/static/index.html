@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY Bharat Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/chatbot_style.css">
+</head>
+<body class="digi-chatbot">
+    <div class="chat-container" id="chatContainer">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="header-info">
+                <div class="header-avatar" aria-hidden="true"></div>
+                <div class="header-text">
+                    <h1 id="portalTitle">MY Bharat Assistant</h1>
+                    <div class="header-status">
+                        <span class="status-dot" id="statusDot"></span>
+                        <span id="statusText">Online</span>
+                    </div>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn" onclick="downloadChat()" title="Download Chat">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                </button>
+                <button class="icon-btn" onclick="restartChat()" title="Clear Chat">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M3 6h18"></path>
+                        <path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path>
+                        <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path>
+                        <line x1="10" y1="11" x2="10" y2="17"></line>
+                        <line x1="14" y1="11" x2="14" y2="17"></line>
+                    </svg>
+                </button>
+                <a class="icon-btn" id="supportLink" href="https://mybharat.gov.in/pages/support" target="_blank" rel="noopener" title="Help & Support">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                        <circle cx="12" cy="17" r="0.5" fill="currentColor"></circle>
+                    </svg>
+                </a>
+            </div>
+        </header>
+
+        <div style="padding: 8px 20px; display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
+            <!-- optional portal selector -->
+            <span id="knowledgeStatus" role="status" style="font-size:12px;"></span>
+        </div>
+        <!-- Messages -->
+        <main class="chat-messages" id="messages" role="log" aria-label="Chat messages"></main>
+
+        <section class="starter-prompts" id="starterPrompts" aria-label="Suggested questions" hidden>
+            <span>Try asking</span>
+            <div class="starter-prompt-list" id="starterPromptList"></div>
+        </section>
+
+        <!-- Input -->
+        <div class="input-area">
+            <div class="input-wrapper">
+                <input 
+                    type="text" 
+                    class="chat-input" 
+                    id="userInput" 
+                    placeholder="Type your question..." 
+                    autocomplete="off"
+                    maxlength="500"
+                >
+            </div>
+            <button class="action-btn" id="actionBtn" onclick="handleActionClick()" title="Send">
+                <span class="send-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </span>
+                <span class="stop-icon">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                        <rect x="6" y="6" width="12" height="12" rx="2"></rect>
+                    </svg>
+                </span>
+            </button>
+        </div>
+
+        <!-- Footer -->
+        <footer class="chat-footer">
+            AI responses may be inaccurate. For official support, visit 
+            <a id="footerSupportLink" href="https://mybharat.gov.in/pages/support" target="_blank" rel="noopener">MY Bharat Support</a>
+        </footer>
+    </div>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script>
+        // ============================================
+        // DOM Elements
+        // ============================================
+        const messagesDiv = document.getElementById('messages');
+        const userInput = document.getElementById('userInput');
+        const starterPrompts = document.getElementById('starterPrompts');
+        const starterPromptList = document.getElementById('starterPromptList');
+        const actionBtn = document.getElementById('actionBtn');
+        const statusDot = document.getElementById('statusDot');
+        const statusText = document.getElementById('statusText');
+        const portalSelect = document.getElementById('portalSelect');
+        const portalTitle = document.getElementById('portalTitle');
+        const headerAvatar = document.querySelector('.header-avatar');
+        const knowledgeStatus = document.getElementById('knowledgeStatus');
+        const supportLink = document.getElementById('supportLink');
+        const footerSupportLink = document.getElementById('footerSupportLink');
+        const myBharatSupportUrl = supportLink.href;
+        const digiLockerSupportUrl = 'https://support.digilocker.gov.in';
+        const digiLockerIcon = 'https://aistore.myscheme.in/_next/image?url=https%3A%2F%2Fcdngovai.myscheme.in%2F64b15bf4c3a58e12cb335ec0%2F671258d90da138a8c829e989%2Flogos%2Fdigilocker-icon.webp&w=828&q=75';
+        const portals = {
+            auto: {
+                name: 'DigiLocker & MY Bharat',
+                badge: 'Q&A',
+                welcome: 'I can help with DigiLocker and MY Bharat. Which portal can I help you with?',
+                starters: ['What is MY Bharat?', 'What is DigiLocker and what are its main features?'],
+            },
+            digilocker: {
+                name: 'DigiLocker',
+                icon: digiLockerIcon,
+                welcome: 'I can help with DigiLocker documents, account access and support. How can I help you today?',
+                starters: [
+                    'How can I share documents from DigiLocker?',
+                    'What types of documents can I store in DigiLocker?',
+                    'What should I do if I forget my DigiLocker password or PIN?',
+                ],
+            },
+            mybharat: {
+                name: 'MY Bharat',
+                badge: 'MY',
+                welcome: 'I can help with MY Bharat registration, volunteering, programmes and certificates. How can I help you today?',
+                starters: ['What is MY Bharat?', 'How do I register on MY Bharat?', 'What is Experiential Learning?'],
+            },
+        };
+        const selectedPortal = () => portalSelect?.value ?? 'mybharat';
+
+        // ============================================
+        // State
+        // ============================================
+        let ws = null;
+        let chatId;
+        let knowledgeHealth = null;
+        let reconnectAttempts = 0;
+        const MAX_RECONNECT_ATTEMPTS = 5;
+
+        let currentBotMessage = null;
+        let isThinking = false;
+        let isGenerating = false;
+        let generationStopped = false;
+
+        // ============================================
+        // URL to Link Converter
+        // ============================================
+        function convertUrlsToLinks(text) {
+            // Protect existing anchor tags first
+            const placeholders = [];
+            text = text.replace(/<a[^>]*>[\s\S]*?<\/a>/gi, (match) => {
+                placeholders.push(match);
+                return `__LINK_${placeholders.length - 1}__`;
+            });
+            
+            // URL pattern: excludes parentheses, brackets and common punctuation
+            const urlPattern = /\b(https?:\/\/[^\s<>"()\[\]]+|www\.[^\s<>"()\[\]]+)/gi;
+            
+            text = text.replace(urlPattern, (url) => {
+                // Clean trailing punctuation including ), ], etc.
+                let cleanUrl = url.replace(/[,.:;)}\]]+$/, '');
+                let href = cleanUrl.startsWith('http') ? cleanUrl : 'https://' + cleanUrl;
+                return `<a href="${href}" target="_blank" rel="noopener noreferrer" style="color: #2563eb; font-weight: 600;">${cleanUrl}</a>`;
+            });
+            
+            // Restore protected anchor tags
+            placeholders.forEach((anchor, i) => {
+                text = text.replace(`__LINK_${i}__`, anchor);
+            });
+            
+            return text;
+        }
+
+        // ============================================
+        // Handle Action Button Click (Send or Stop)
+        // ============================================
+        function handleActionClick() {
+            if (isGenerating) {
+                stopGeneration();
+            } else {
+                sendMessage();
+            }
+        }
+
+        // ============================================
+        // Stop Generation
+        // ============================================
+        function stopGeneration() {
+            generationStopped = true;
+            isGenerating = false;
+            isThinking = false;
+            
+            const targetElement = currentBotMessage;
+            
+            // Add "(stopped)" indicator to current response if exists
+            if (targetElement && targetElement.innerHTML) {
+                const content = targetElement.innerHTML;
+                if (content && !content.includes('typing-indicator') && !content.includes('(stopped)')) {
+                    targetElement.innerHTML = content + ' <span style="color: var(--text-muted); font-style: italic;">(stopped)</span>';
+                } else if (content.includes('typing-indicator')) {
+                    targetElement.innerHTML = '<span style="color: var(--text-muted); font-style: italic;">Generation stopped.</span>';
+                }
+            }
+            
+            currentBotMessage = null;
+            
+            // Close and reconnect WebSocket to discard any pending response chunks
+            if (ws) {
+                ws.close();
+            }
+            connectWebSocket();
+            
+            // Re-enable input and reset button
+            userInput.disabled = false;
+            actionBtn.disabled = false;
+            actionBtn.classList.remove('generating');
+            actionBtn.title = 'Send';
+            userInput.focus();
+        }
+
+        // ============================================
+        // Connection Status
+        // ============================================
+        function setConnectionStatus(connected) {
+            for (const button of starterPromptList.children) button.disabled = !connected;
+            if (connected) {
+                statusDot.classList.remove('offline');
+                statusText.textContent = 'Online';
+                actionBtn.disabled = false;
+                userInput.disabled = false;
+                userInput.placeholder = 'Type your question...';
+            } else {
+                statusDot.classList.add('offline');
+                statusText.textContent = 'Connecting...';
+                actionBtn.disabled = true;
+                userInput.disabled = true;
+                userInput.placeholder = 'Connecting to server...';
+            }
+        }
+
+        // ============================================
+        // WebSocket Connection
+        // ============================================
+        function connectWebSocket() {
+            const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+            const wsUrl = `${protocol}//${window.location.host}/ws?source=${encodeURIComponent(selectedPortal())}`;
+
+            setConnectionStatus(false);
+            knowledgeHealth = null;
+            knowledgeStatus.textContent = 'Checking knowledge files…';
+            const socket = new WebSocket(wsUrl);
+            ws = socket;
+
+            socket.onopen = () => {
+                if (ws !== socket) return;
+                socket.send(JSON.stringify({type: 'resume_chat', id: chatId}));
+                console.log('WebSocket connected');
+                reconnectAttempts = 0;
+                setConnectionStatus(true);
+                fetch('/health').then(response => {
+                    if (!response.ok) throw new Error('Knowledge status request failed');
+                    return response.json();
+                }).then(health => {
+                    if (ws !== socket) return;
+                    knowledgeHealth = health;
+                    updateKnowledgeStatus();
+                }).catch(() => {
+                    if (ws === socket) knowledgeStatus.textContent = 'Knowledge status unavailable.';
+                });
+            };
+
+            socket.onmessage = (event) => {
+                if (ws !== socket) return;
+                const data = event.data;
+                
+                // End of response
+                if (data === '[DONE]') {
+                    // Convert any plain URLs to clickable links in the completed message
+                    if (currentBotMessage && currentBotMessage.innerHTML) {
+                        currentBotMessage.innerHTML = convertUrlsToLinks(currentBotMessage.innerHTML);
+                    }
+                    
+                    // Add action buttons after generation is complete
+                    if (currentBotMessage) {
+                        addMessageActions(currentBotMessage);
+                        scrollToBottom(true); // Force scroll to show action buttons
+                    }
+                    
+                    // Reset button to send state and re-enable input
+                    actionBtn.classList.remove('generating');
+                    actionBtn.title = 'Send';
+                    isGenerating = false;
+                    currentBotMessage = null;
+                    isThinking = false;
+                    actionBtn.disabled = false;
+                    userInput.disabled = false;
+                    userInput.focus();
+                    return;
+                }
+
+                // Ignore stale responses from previous stopped requests
+                if (generationStopped) {
+                    return;
+                }
+
+                // Start of response - clear thinking indicator
+                if (isThinking) {
+                    currentBotMessage.innerHTML = '';
+                    isThinking = false;
+
+                }
+
+                // Create message element if needed
+                if (!currentBotMessage) {
+                    currentBotMessage = appendMessage('bot', '');
+                }
+
+                // Append streaming text
+                currentBotMessage.innerHTML += data;
+                scrollToBottom(); // Will only scroll if user is near bottom
+            };
+
+            socket.onclose = () => {
+                if (ws !== socket) return;
+                console.log('WebSocket disconnected');
+                setConnectionStatus(false);
+
+                if (reconnectAttempts < MAX_RECONNECT_ATTEMPTS) {
+                    reconnectAttempts++;
+                    const delay = Math.min(1000 * Math.pow(2, reconnectAttempts), 10000);
+                    console.log(`Reconnecting in ${delay / 1000}s (attempt ${reconnectAttempts})`);
+                    setTimeout(() => {
+                        if (ws === socket) connectWebSocket();
+                    }, delay);
+                } else {
+                    appendMessage('bot', 'Connection lost. Please refresh the page to reconnect.');
+                }
+            };
+
+            socket.onerror = (err) => {
+                if (ws === socket) console.error('WebSocket error:', err);
+            };
+        }
+
+        // ============================================
+        // Message Functions
+        // ============================================
+        function getCurrentTime() {
+            const now = new Date();
+            return now.toLocaleTimeString('en-US', { 
+                hour: 'numeric', 
+                minute: '2-digit',
+                hour12: true 
+            });
+        }
+
+        function renderPortalAvatar(container) {
+            const { icon, badge } = portals[selectedPortal()];
+            if (icon) {
+                const image = document.createElement('img');
+                image.src = icon;
+                image.alt = '';
+                container.replaceChildren(image);
+            } else {
+                container.textContent = badge;
+            }
+        }
+
+        function addMessageActions(messageElement) {
+            const contentContainer = messageElement.closest('.message-content');
+            if (!contentContainer || contentContainer.querySelector('.message-actions')) return;
+            
+            const actions = document.createElement('div');
+            actions.className = 'message-actions';
+            actions.innerHTML = `
+                <span class="message-feedback-label">Was this helpful?</span>
+                <button class="msg-action-btn like-btn" title="Helpful" onclick="handleLike(this)">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
+                    </svg>
+                </button>
+                <button class="msg-action-btn dislike-btn" title="Not helpful" onclick="handleDislike(this)">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3zm7-13h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17"></path>
+                    </svg>
+                </button>
+                <button class="msg-action-btn copy-btn" title="Copy" onclick="handleCopy(this)">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                </button>
+            `;
+            contentContainer.appendChild(actions);
+        }
+
+        function appendMessage(sender, text) {
+            // Create wrapper
+            const wrapper = document.createElement('div');
+            wrapper.className = `message-wrapper ${sender}`;
+
+            // Create avatar
+            const avatar = document.createElement('div');
+            avatar.className = 'message-avatar';
+            if (sender === 'bot') {
+                avatar.setAttribute('aria-hidden', 'true');
+                renderPortalAvatar(avatar);
+            } else {
+                avatar.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>`;
+            }
+
+            // Create content container
+            const content = document.createElement('div');
+            content.className = 'message-content';
+
+            // Create message bubble
+            const div = document.createElement('div');
+            div.className = `message ${sender}-message`;
+            div.innerHTML = sender === 'bot' ? text : escapeHtml(text);
+
+            // Create timestamp
+            const time = document.createElement('span');
+            time.className = 'message-time';
+            time.textContent = getCurrentTime();
+
+            // Assemble
+            content.appendChild(div);
+            content.appendChild(time);
+
+            wrapper.appendChild(avatar);
+            wrapper.appendChild(content);
+            messagesDiv.appendChild(wrapper);
+
+            // Force scroll only for user messages, not during bot response
+            scrollToBottom(sender === 'user');
+            return div;
+        }
+
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        function isNearBottom() {
+            // Check if user is within 100px of the bottom
+            const threshold = 100;
+            return (messagesDiv.scrollHeight - messagesDiv.scrollTop - messagesDiv.clientHeight) < threshold;
+        }
+
+        function scrollToBottom(force = false) {
+            // Only auto-scroll if user is near bottom or force is true
+            if (force || isNearBottom()) {
+                messagesDiv.scrollTop = messagesDiv.scrollHeight;
+            }
+        }
+
+        function showTypingIndicator(element) {
+            element.innerHTML = `
+                <div class="typing-indicator">
+                    <span></span><span></span><span></span>
+                </div>
+            `;
+            scrollToBottom(true); // Force scroll when showing typing indicator
+        }
+
+        // ============================================
+        // Send Message
+        // ============================================
+        function sendMessage() {
+            const text = userInput.value.trim();
+            if (!text) return;
+
+            if (ws && ws.readyState === WebSocket.OPEN) {
+                starterPrompts.hidden = true;
+                appendMessage('user', text);
+                userInput.value = '';
+                userInput.disabled = true;
+                
+                // Switch button to stop state
+                actionBtn.classList.add('generating');
+                actionBtn.title = 'Stop';
+                isGenerating = true;
+                generationStopped = false;
+
+                currentBotMessage = appendMessage('bot', '');
+                showTypingIndicator(currentBotMessage);
+                isThinking = true;
+
+                ws.send(text);
+            } else {
+                appendMessage('bot', 'Reconnecting to server... Please try again in a moment.');
+                connectWebSocket();
+            }
+        }
+
+        // ============================================
+        // Download Chat
+        // ============================================
+        function downloadChat() {
+            const messages = messagesDiv.querySelectorAll('.message-wrapper');
+            if (messages.length === 0) {
+                showToast('No messages to download');
+                return;
+            }
+
+            const portal = selectedPortal();
+            const assistantName = `${portals[portal].name} Assistant`;
+            let chatContent = `${assistantName} - Chat History\n`;
+            chatContent += 'Downloaded: ' + new Date().toLocaleString() + '\n';
+            chatContent += '='.repeat(50) + '\n\n';
+
+            messages.forEach((wrapper) => {
+                const isUser = wrapper.classList.contains('user');
+                const messageEl = wrapper.querySelector('.message');
+                const timeEl = wrapper.querySelector('.message-time');
+                const sender = isUser ? 'You' : assistantName;
+                const time = timeEl ? timeEl.textContent : '';
+                const text = messageEl ? (messageEl.innerText || messageEl.textContent) : '';
+
+                chatContent += `[${time}] ${sender}:\n${text}\n\n`;
+            });
+
+            const blob = new Blob([chatContent], { type: 'text/plain' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `${portal === 'auto' ? 'assistant' : portal}-chat-${new Date().toISOString().slice(0,10)}.txt`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+
+            showToast('Chat downloaded!');
+        }
+
+        // ============================================
+        // Restart Chat
+        // ============================================
+        function showStarterPrompts(questions) {
+            starterPromptList.replaceChildren();
+            for (const question of questions) {
+                const button = document.createElement('button');
+                button.type = 'button';
+                button.textContent = question;
+                button.addEventListener('click', () => {
+                    userInput.value = question;
+                    userInput.focus();
+                });
+                starterPromptList.appendChild(button);
+            }
+            starterPrompts.hidden = false;
+        }
+
+        function restartChat() {
+            const portal = portals[selectedPortal()];
+            chatId = Array.from(crypto.getRandomValues(new Uint8Array(16)), byte => byte.toString(16).padStart(2, '0')).join('');
+            portalTitle.textContent = document.title = `${portal.name} Assistant`;
+            renderPortalAvatar(headerAvatar);
+            updateSupportLinks();
+            updateKnowledgeStatus();
+
+            currentBotMessage = null;
+            isThinking = false;
+            isGenerating = false;
+            generationStopped = false;
+            reconnectAttempts = 0;
+            messagesDiv.innerHTML = '';
+            appendMessage('bot', `Namaste! 🙏 ${portal.welcome}`);
+            showStarterPrompts(portal.starters);
+            userInput.value = '';
+            actionBtn.classList.remove('generating');
+            actionBtn.title = 'Send';
+
+            if (ws) ws.close();
+            connectWebSocket();
+        }
+
+        // ============================================
+        // Event Listeners
+        // ============================================
+        function updateSupportLinks() {
+            const isMyBharat = selectedPortal() === 'mybharat';
+            const supportUrl = isMyBharat ? myBharatSupportUrl : digiLockerSupportUrl;
+            supportLink.href = supportUrl;
+            footerSupportLink.href = supportUrl;
+            footerSupportLink.textContent = isMyBharat ? 'MY Bharat Support' : 'support.digilocker.gov.in';
+        }
+
+        function updateKnowledgeStatus() {
+            if (!knowledgeHealth) return;
+            const portal = selectedPortal();
+            if (portal === 'digilocker') {
+                knowledgeStatus.textContent = knowledgeHealth.sources.digilocker
+                    ? 'DigiLocker knowledge loaded'
+                    : 'DigiLocker content is unavailable.';
+                return;
+            }
+            const prefix = portal === 'auto' && knowledgeHealth.sources.digilocker ? 'DigiLocker loaded. ' : '';
+            const files = Object.entries(knowledgeHealth.mybharat_files ?? {});
+            if (files.length !== 2) {
+                knowledgeStatus.textContent = prefix + 'MY Bharat file status unavailable.';
+                return;
+            }
+            const problems = files.filter(([, file]) => file.status !== 'loaded');
+            if (!problems.length) {
+                knowledgeStatus.textContent = `${prefix}${files.map(([name]) => name).join(' and ')} loaded.`;
+                return;
+            }
+            const labels = {missing: 'missing', invalid: 'invalid', empty: 'empty', no_faqs: 'has no FAQs'};
+            const details = problems.map(([name, file]) => `${name} ${labels[file.status] ?? 'unavailable'}`);
+            const status = files.some(([, file]) => file.status === 'loaded') ? 'partial' : 'unavailable';
+            knowledgeStatus.textContent = `${prefix}MY Bharat ${status}. ${details.join(', ')}.`;
+        }
+
+        portalSelect?.addEventListener('change', restartChat);
+
+        userInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                sendMessage();
+            }
+        });
+
+        // ============================================
+        // Message Action Handlers
+        // ============================================
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            toast.textContent = message;
+            toast.classList.add('show');
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 2000);
+        }
+
+        function handleLike(btn) {
+            const actionsContainer = btn.parentElement;
+            const dislikeBtn = actionsContainer.querySelector('.dislike-btn');
+            
+            // Toggle like state
+            if (btn.classList.contains('liked')) {
+                btn.classList.remove('liked');
+                btn.innerHTML = `
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
+                    </svg>
+                `;
+            } else {
+                btn.classList.add('liked');
+                btn.innerHTML = `
+                    <svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
+                    </svg>
+                `;
+                // Remove dislike if present
+                if (dislikeBtn.classList.contains('disliked')) {
+                    dislikeBtn.classList.remove('disliked');
+                    dislikeBtn.innerHTML = `
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3zm7-13h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17"></path>
+                        </svg>
+                    `;
+                }
+                showToast('Thanks for your feedback!');
+            }
+        }
+
+        function handleDislike(btn) {
+            const actionsContainer = btn.parentElement;
+            const likeBtn = actionsContainer.querySelector('.like-btn');
+            
+            // Toggle dislike state
+            if (btn.classList.contains('disliked')) {
+                btn.classList.remove('disliked');
+                btn.innerHTML = `
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3zm7-13h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17"></path>
+                    </svg>
+                `;
+            } else {
+                btn.classList.add('disliked');
+                btn.innerHTML = `
+                    <svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3zm7-13h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17"></path>
+                    </svg>
+                `;
+                // Remove like if present
+                if (likeBtn.classList.contains('liked')) {
+                    likeBtn.classList.remove('liked');
+                    likeBtn.innerHTML = `
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path>
+                        </svg>
+                    `;
+                }
+                showToast('Thanks for your feedback!');
+            }
+        }
+
+        function handleCopy(btn) {
+            const messageContent = btn.closest('.message-content');
+            const messageElement = messageContent.querySelector('.message');
+            const text = messageElement.innerText || messageElement.textContent;
+            
+            navigator.clipboard.writeText(text).then(() => {
+                btn.classList.add('copied');
+                btn.innerHTML = `
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="20 6 9 17 4 12"></polyline>
+                    </svg>
+                `;
+                showToast('Copied to clipboard!');
+                
+                setTimeout(() => {
+                    btn.classList.remove('copied');
+                    btn.innerHTML = `
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                        </svg>
+                    `;
+                }, 2000);
+            }).catch(err => {
+                showToast('Failed to copy');
+                console.error('Copy failed:', err);
+            });
+        }
+
+        // Initialize
+        restartChat();
+    </script>
+</body>
+</html>

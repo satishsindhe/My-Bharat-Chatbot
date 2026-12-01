@@ -1,0 +1,38 @@
+﻿FROM 183295421833.dkr.ecr.ap-south-2.amazonaws.com/digi-chatbot:base
+WORKDIR /app
+
+# Install runtime dependencies
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    curl \
+    supervisor \
+    nginx \
+    nginx-extras \
+    && rm -rf /var/lib/apt/lists/* && \
+    useradd -m -u 1000 appuser
+
+# Install from pre-built wheels
+RUN pip install --no-cache-dir --upgrade pip && \
+    pip install --no-cache-dir --no-index --find-links=/wheels -r requirements.txt && \
+    pip install --no-cache-dir --no-index --find-links=/wheels uvicorn[standard] && \
+    rm -rf /wheels
+
+# Copy application code
+COPY . /app
+
+# Copy supervisord configuration
+COPY dockerconfig/supervisord.conf /etc/supervisor/conf.d/supervisord.conf
+
+# Copy nginx configuration
+COPY dockerconfig/nginx.conf /etc/nginx/nginx.conf
+COPY dockerconfig/custom_error.html /usr/share/nginx/html/custom_error.html
+
+# Create data directory and supervisord log directory with proper permissions
+RUN mkdir -p /app/data /var/log/supervisor /var/run/supervisor /var/log/nginx /var/lib/nginx && \
+    chown -R appuser:appuser /app/data /var/log/supervisor /var/run/supervisor && \
+    chown -R root:root /var/log/nginx /var/lib/nginx
+
+# Expose nginx port
+EXPOSE 80
+
+# Run with supervisord
+CMD ["/usr/bin/supervisord", "-c", "/etc/supervisor/conf.d/supervisord.conf"]
