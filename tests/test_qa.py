@@ -3,6 +3,7 @@ import csv
 import hashlib
 import html
 import json
+import os
 from pathlib import Path
 import sys
 import tempfile
@@ -15,7 +16,7 @@ import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'src_code'))
 import main
-from external_assistant import AUTH_URL, CHAT_URL, WIDGET_URL, ExternalAssistant, ExternalAssistantError
+from external_assistant import AUTH_URL, CHAT_URL, WIDGET_URL, ExternalAssistant
 from knowledge import Encoder, KnowledgeStore, load_digilocker, load_website
 from ingest_mybharat import canonical, extract_records, write_snapshot
 from fastapi.testclient import TestClient
@@ -93,69 +94,25 @@ class IngestionTests(unittest.TestCase):
 
 
 class GuidedAnswerTests(unittest.TestCase):
-    def test_external_assistant_only_replaces_mybharat_no_match(self):
-        path = Path(main.CONFIG["question_log_path"])
-        offset = path.stat().st_size if path.exists() else 0
-        question = "Quantum penguin orbits"
-        assistant = Mock(ask=AsyncMock(return_value={
-            "answer": (
-                "**External reply** with <script>alert(1)</script> "
-                f"[MY Bharat Knowledge Assistant]({WIDGET_URL}) {WIDGET_URL.upper()}?example=1"
-            ),
-            "verdict": "answered",
-            "sources": [{"url": "https://mybharat.gov.in/faqs", "title": "FAQs"},
-                        {"url": WIDGET_URL + "?example=1", "title": "MY Bharat Knowledge Assistant"},
-                        {"url": "javascript:alert(1)", "title": "Invalid"}],
-        }))
-        with patch.dict(main.CONFIG, {"embedding_backend": "tfidf-preview", "enable_digilocker": False}), TestClient(main.app) as client:
-            with patch.object(main, "external_assistant", assistant):
-                response = client.post("/chat", json={"text": question}).raise_for_status().json()
-                self.assertEqual(response["mode"], "external_answer")
-                self.assertIn("<strong>External reply</strong>", response["response"])
-                self.assertIn("&lt;script&gt;", response["response"])
-                self.assertNotIn("javascript:", response["response"])
-                self.assertNotIn(WIDGET_URL.casefold(), response["response"].casefold())
-                self.assertEqual([s["url"] for s in response["sources"]], ["https://mybharat.gov.in/faqs"])
-                assistant.ask.assert_awaited_once_with(question)
-                for text in ("How do I register on MY Bharat?", "What is my ticket status?", question + " name@example.test"):
-                    client.post("/chat", json={"text": text}).raise_for_status()
-                assistant.ask.assert_awaited_once_with(question)
-
-                assistant.ask.return_value = {
-                    "answer": f"Unverified upstream reply. Visit {WIDGET_URL}",
-                    "verdict": "refused",
-                    "sources": [{"url": WIDGET_URL, "title": "MY Bharat Knowledge Assistant"}],
-                }
-                with client.websocket_connect("/ws?source=mybharat") as ws:
-                    ws.send_text(question)
-                    response = ws.receive_text()
-                    self.assertIn("I can only help with questions about MY Bharat and its programmes.", response)
-                    self.assertIn("https://mybharat.gov.in/pages/support", response)
-                    self.assertNotIn("Unverified upstream reply", response)
-                    self.assertNotIn("Sources", response)
-                    self.assertNotIn(WIDGET_URL, response)
-                    self.assertEqual(ws.receive_text(), "[DONE]")
-
-                assistant.ask.return_value = {"answer": "Reply without any citations.", "verdict": "answered"}
-                response = client.post("/chat", json={"text": question}).raise_for_status().json()
-                self.assertEqual(response["response"], "Reply without any citations.")
-                self.assertEqual(response["sources"], [])
-
-                assistant.ask.side_effect = ExternalAssistantError("Upstream unavailable")
-                with client.websocket_connect("/ws?source=mybharat") as ws:
-                    ws.send_text(question)
-                    response = ws.receive_text()
-                    self.assertIn("Knowledge Assistant is unavailable", response)
-                    self.assertNotIn("I could not verify", response)
-                    self.assertEqual(ws.receive_text(), "[DONE]")
-        with path.open("rb") as log:
-            log.seek(offset)
-            rows = [json.loads(line) for line in log]
-        self.assertEqual([(r["outcome"], r["answered"]) for r in rows], [
-            ("external_answer", "yes"), ("answered", "yes"), ("account_lookup", "no"),
-            ("private_input", "no"), ("external_unanswered", "no"), ("external_answer", "yes"),
-            ("external_unavailable", "no"),
-        ])
+    def test_mybharat_misses_stay_local_even_with_old_external_settings(self):
+        settings = {"embedding_backend": "tfidf-preview", "enable_digilocker": False}
+        credentials = {"MYBHARAT_EXTERNAL_USERNAME": "test-user", "MYBHARAT_EXTERNAL_PASSWORD": "test-password"}
+        with (patch.dict(main.CONFIG, settings), patch.dict(os.environ, credentials),
+              patch.object(ExternalAssistant, "start", new_callable=AsyncMock) as sign_in,
+              patch.object(ExternalAssistant, "ask", new_callable=AsyncMock) as ask_external,
+              TestClient(main.app) as client):
+            unknown = "How many moons does Jupiter have?"
+            response = client.post("/chat", json={"text": unknown}).raise_for_status().json()
+            self.assertEqual(response["mode"], "guidance")
+            self.assertEqual(response["context"], [])
+            self.assertIn("Which programme or action do you mean?", response["response"])
+            self.assertEqual(client.get("/health").json()["external_fallback"], "disabled")
+            with client.websocket_connect("/ws?source=mybharat") as ws:
+                ws.send_text(unknown)
+                self.assertEqual(ws.receive_text(), response["response"])
+                self.assertEqual(ws.receive_text(), "[DONE]")
+            sign_in.assert_not_awaited()
+            ask_external.assert_not_awaited()
 
     def test_question_log_records_outcomes_and_groups_resumed_chats(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -628,6 +585,8 @@ class GuidedAnswerTests(unittest.TestCase):
 
     def test_mybharat_uses_the_same_faq_for_misspelled_questions(self):
         cases = [
+            ("How do I register on MY Bharat?", "  my  bhart   registrtion proces  "),
+            ("Unable to register in MY Bharat", "unable to registerin my bharat"),
             ("What is Nasha Mukt Yuva?", "Waht is Nasha Mkut Yuva?"),
             ("What is Experiential Learning?", "What is EXPERIENITAL LEARNNG?"),
             ("How do I register on MY Bharat?", "How do I registar on Mybahrat?"),
@@ -874,6 +833,34 @@ class RoutingTests(unittest.TestCase):
         )
         text = "Can I renew my passport with AB-REGISTAR42 or https://example.test/registar?"
         self.assertEqual(main.correct_question_spelling(text), text)
+        protected = (
+            'PAN Aadhaar UAN VBYLD DigiLocker MY Bharat for Dr. Downlod, '
+            'name: "Crad Bhart"; downlod+work@example.test; www.example.test/downlod; AB-REGISTAR42'
+        )
+        self.assertEqual(main.correct_question_spelling("Please check the registrtion proces. " + protected),
+                         "Please check the registration process. " + protected)
+
+    def test_mybharat_semantic_search_keeps_results_from_both_query_forms(self):
+        template = self.web[0]
+        rows = [
+            {**template, "id": "events", "prompt": "Where are youth events shown?", "completion": "Events answer."},
+            {**template, "id": "classes", "prompt": "Where are youth classes shown?", "completion": "Classes answer."},
+        ]
+        encoder = Mock(backend="tfidf-preview")
+        encoder.encode.side_effect = lambda prompts: np.ones((len(prompts), 1), dtype="float32")
+        verifier = Mock()
+        store = KnowledgeStore(rows, encoder, verifier)
+        raw = "Where can I see yoouth listings?"
+        corrected = "Where can I see youth listings?"
+        verifier.scores.side_effect = [[0.99, 0.72], [0.72, 0.96]]
+        encoder.encode.reset_mock()
+        result = store.match_faq(raw, corrected, report_ambiguity=True)
+        self.assertEqual(result["match_type"], "ambiguous")
+        encoder.encode.assert_called_once_with([raw.casefold().rstrip("?"), corrected.casefold().rstrip("?")])
+
+        verifier.scores.side_effect = [[0.99, 0.72], [0.72, 0.89]]
+        result = store.match_faq(raw, corrected)
+        self.assertEqual(result["id"], "events")
 
     def test_digilocker_typos_reach_the_original_csv_answers(self):
         for question, faq_id in [

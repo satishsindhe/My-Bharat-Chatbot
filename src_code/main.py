@@ -11,28 +11,24 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 from threading import Lock
 from typing import Literal
-from urllib.parse import urlsplit
 from uuid import uuid4
 
-import httpx
 from fastapi import FastAPI, HTTPException, WebSocket, WebSocketDisconnect
 from fastapi.responses import HTMLResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 if __package__:
-    from .external_assistant import ExternalAssistant, ExternalAssistantError, WIDGET_URL
-    from .question_log import redact_question, record_question, write_log
+    from .question_log import record_question, write_log
     from .knowledge import (
         FAQ_EQUIVALENCE_MODEL, FAQ_EVIDENCE_MODEL, Encoder, FAQEquivalence, KnowledgeStore, Reranker,
-        correct_question_spelling, file_hash, load_digilocker, load_website, normalize_question, supports_request,
+        correct_question_spelling, file_hash, load_digilocker, load_website, normalize_query_text, normalize_question, supports_request,
     )
 else:
-    from external_assistant import ExternalAssistant, ExternalAssistantError, WIDGET_URL
-    from question_log import redact_question, record_question, write_log
+    from question_log import record_question, write_log
     from knowledge import (
         FAQ_EQUIVALENCE_MODEL, FAQ_EVIDENCE_MODEL, Encoder, FAQEquivalence, KnowledgeStore, Reranker,
-        correct_question_spelling, file_hash, load_digilocker, load_website, normalize_question, supports_request,
+        correct_question_spelling, file_hash, load_digilocker, load_website, normalize_query_text, normalize_question, supports_request,
     )
 
 SCRIPT_DIR = Path(__file__).resolve().parent
@@ -62,13 +58,6 @@ sessions = OrderedDict()
 website_fetched_at = None
 mybharat_files = {}
 csv_sha256 = None
-external_assistant = None
-WIDGET_HOST = urlsplit(WIDGET_URL).hostname
-WIDGET_ADDRESS = rf"(?:https?://)?(?:www\.)?{re.escape(WIDGET_HOST)}(?![\w.-])(?::\d+)?(?:[/#?][^\s<>\[\]()\"']*)?"
-WIDGET_REFERENCE = re.compile(
-    rf"\[[^\]\n]*\]\(\s*<?{WIDGET_ADDRESS}>?\s*\)|(?<![\w.-])<?{WIDGET_ADDRESS}>?",
-    re.I,
-)
 GREETINGS = {"hi", "hello", "hey", "namaste", "good morning", "good evening"}
 QUIZ_TOPIC = re.compile(r"\b(?:quiz|quizzes|vbyld|viksit bharat young leaders dialogue)\b", re.I)
 CALIBRATED_RERANKER = FAQ_EVIDENCE_MODEL
@@ -213,7 +202,7 @@ def load_mybharat_file(path):
 
 @asynccontextmanager
 async def lifespan(app):
-    global encoder, stores, reranker, website_fetched_at, csv_sha256, external_assistant
+    global encoder, stores, reranker, website_fetched_at, csv_sha256
     await asyncio.to_thread(write_log, CONFIG["question_log_path"])
     digilocker_enabled = CONFIG["enable_digilocker"]
     csv_sha256 = file_hash(CONFIG["csv_path"]) if digilocker_enabled else None
@@ -252,17 +241,9 @@ async def lifespan(app):
     stores["mybharat"] = await asyncio.to_thread(KnowledgeStore, web, encoder, faq_equivalence, faq_evidence)
     mybharat_files.update({"mybharat.json": snapshot_status, "mybharat-guided.json": guided_status})
     logger.info("MY Bharat knowledge files: %s", mybharat_files)
-    username = os.getenv("MYBHARAT_EXTERNAL_USERNAME")
-    password = os.getenv("MYBHARAT_EXTERNAL_PASSWORD")
-    external_assistant = ExternalAssistant(username, password) if username and password else None
     try:
-        if external_assistant:
-            await external_assistant.start()
         yield
     finally:
-        if external_assistant:
-            await external_assistant.close()
-            external_assistant = None
         encoder = None
         reranker = None
         csv_sha256 = None
@@ -401,7 +382,7 @@ def rerank_candidates(model, question, candidates):
 async def answer_query(query, *, memory_key=None):
     sid = query.session_id or str(uuid4())
     key = memory_key if memory_key is not None else sid
-    original = query.text.strip()
+    original = normalize_query_text(query.text)
     text = correct_question_spelling(original, tuple(store.question_words for store in stores.values()))
     base = {"session_id": sid, "sources": [], "context": [], "mode": "guidance", "outcome": "no_match"}
     selected = query.source if query.source != "auto" else None
@@ -625,16 +606,17 @@ async def answer_query(query, *, memory_key=None):
         else:
             message = (
                 "I could not verify an answer in the MY Bharat FAQs. "
-                f"Please specify the programme or action, or visit {help_link}."
+                f"Which programme or action do you mean? You can also visit {help_link}."
             )
         if offer:
             return with_ticket_offer(reply(message, source="mybharat", sources=[SUPPORT_PAGE], outcome=outcome))
         return reply(message, source="mybharat", outcome=outcome)
 
     if source in (None, "mybharat"):
-        digi_exact = source is None and any(KnowledgeStore.matches_question(
-            row, text
-        ) for row in stores["digilocker"].records)
+        digi_exact = source is None and any(
+            KnowledgeStore.matches_question(row, form)
+            for row in stores["digilocker"].records for form in (original, text)
+        )
 
         def find_mybharat_faq():
             with encode_lock:
@@ -651,6 +633,7 @@ async def answer_query(query, *, memory_key=None):
                         *questions,
                         contextual_query=None if ticket_request else contextual_query,
                         allow_semantic=not digi_exact,
+                        report_ambiguity=True,
                     )
                     if match or not issue_question or digi_exact:
                         return match
@@ -662,6 +645,8 @@ async def answer_query(query, *, memory_key=None):
         faq = await asyncio.to_thread(find_mybharat_faq)
         if faq and digi_exact:
             return reply("Is your question about DigiLocker or MY Bharat? Please select a portal.", outcome="clarification")
+        if faq and faq.get("match_type") == "ambiguous":
+            return reply("Which MY Bharat programme or action do you mean?", source="mybharat", outcome="clarification")
         if faq or source == "mybharat":
             return mybharat_reply(faq)
 
@@ -724,7 +709,7 @@ async def health_check():
             "mybharat_faq_equivalence_model": mybharat.faq_equivalence.name if mybharat and mybharat.faq_equivalence else None,
             "mybharat_faq_evidence_model": mybharat.faq_evidence.name if mybharat and mybharat.faq_evidence else None,
             "generation": "stored_answers",
-            "external_fallback": ("ready" if external_assistant.ready else "connecting") if external_assistant else "disabled",
+            "external_fallback": "disabled",
             "storage": "RAM", "sources": {name: len(store.records) for name, store in stores.items()},
             "mybharat_files": mybharat_files,
             "mybharat_fetched_at": website_fetched_at,
@@ -749,9 +734,6 @@ async def answer_and_log(query, entry_point, *, memory_key=None):
     response = {}
     try:
         response = await answer_query(query, memory_key=memory_key)
-        if (external_assistant and response.get("source") == "mybharat"
-                and response["outcome"] == "no_match"):
-            response = await use_external_answer(query.text.strip(), response, memory_key)
         return response
     finally:
         session_id = memory_key[-1] if memory_key else query.session_id or response.get("session_id") or uuid4().hex
@@ -759,54 +741,6 @@ async def answer_and_log(query, entry_point, *, memory_key=None):
             record_question, CONFIG["question_log_path"], query.text, session_id, entry_point,
             response.get("source", query.source), response.get("outcome", "error"),
         )
-
-
-async def use_external_answer(question, response, memory_key):
-    if redact_question(question) != question:
-        return {**response, "outcome": "private_input",
-                "response": "Please remove personal details and ask again so I can check the MY Bharat Knowledge Assistant."}
-    try:
-        result = await asyncio.wait_for(external_assistant.ask(question), timeout=50)
-    except (asyncio.TimeoutError, httpx.HTTPError, ExternalAssistantError, ValueError, TypeError, KeyError) as error:
-        logger.warning("MY Bharat Knowledge Assistant could not respond (%s)", type(error).__name__)
-        return {**response, "outcome": "external_unavailable",
-                "response": "The MY Bharat Knowledge Assistant is unavailable. Please try again later or visit "
-                            + source_link(MYBHARAT_SUPPORT, "MY Bharat Support") + "."}
-
-    answer = WIDGET_REFERENCE.sub("", result["answer"]).strip()
-    if (not answer or result.get("verdict") in ("refused", "unanswered", "out_of_scope", "no_match")
-            or result.get("fallback")):
-        return {
-            **response, "outcome": "external_unanswered", "sources": [SUPPORT_PAGE],
-            "response": "I can only help with questions about MY Bharat and its programmes. For assistance, visit "
-                        + source_link(MYBHARAT_SUPPORT, "MY Bharat Support") + ".",
-        }
-
-    citations = []
-    upstream_sources = result.get("sources")
-    if isinstance(upstream_sources, list):
-        for source in upstream_sources[:10]:
-            if not isinstance(source, dict):
-                continue
-            url = source.get("url")
-            if not isinstance(url, str) or WIDGET_HOST in url.casefold() or any(c.isspace() for c in url):
-                continue
-            try:
-                parsed = urlsplit(url)
-            except ValueError:
-                continue
-            if parsed.scheme == "https" and parsed.hostname and parsed.username is None:
-                title = WIDGET_REFERENCE.sub("", str(source.get("title") or "")).strip()
-                citations.append({"title": title or url, "url": url})
-    answer = format_mybharat_answer(answer)
-    if citations:
-        answer += "\n\n<strong>Sources</strong>\n" + "\n".join(source_link(s["url"], s["title"]) for s in citations)
-    external = {
-        "response": answer, "source": "mybharat", "sources": citations, "context": [],
-        "mode": "external_answer", "outcome": "external_answer",
-    }
-    remember_answer(memory_key or response["session_id"], "mybharat", topic_from_prompt(question), question, external)
-    return {**response, **external}
 
 
 @app.post("/chat")

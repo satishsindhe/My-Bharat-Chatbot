@@ -36,21 +36,10 @@ Review `no_match` rows for missing knowledge or question variants. Other
 outcomes identify causes such as a clarification request or unavailable account
 status. Use reviewed questions to update `data/mybharat-guided.json`.
 
-## External MY Bharat fallback
+## MY Bharat query matching
 
-Set `MYBHARAT_EXTERNAL_USERNAME` and `MYBHARAT_EXTERNAL_PASSWORD` in the
-server process environment to enable the Knowledge Assistant fallback. The
-chatbot uses it for MY Bharat questions with no local match. It sends a
-single question per request and displays the returned answer and relevant
-citations. When the external assistant has no answer, the chatbot links to
-official MY Bharat Support.
-Questions that match the contact or credential masks stay local.
-
-The server signs in at startup and renews the session in the background before
-the ID token expires. `GET /health` reports `external_fallback` as `ready`,
-`connecting`, or `disabled`.
-
-The question log records successful external replies as `external_answer`.
-These entries identify questions that received a reply but still lack a local
-answer. The fallback uses the test widget's hosted Cognito sign-in flow and
-chat endpoint.
+The app checks original and spelling-corrected wording against the two
+local knowledge files. For semantic lookup it combines candidates from both
+forms, then uses the existing relevance models and checks for wording that
+changes the question's scope. When a question has no clear match, the app
+asks for clarification or links to the official MY Bharat support page.

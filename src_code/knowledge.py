@@ -25,14 +25,33 @@ SPELLING_TERMS = (
     "Aadhaar", "Bharat", "DigiLocker", "experiential", "learning", "register", "registration",
     "receive", "download", "certificate", "password", "volunteer", "volunteering", "retrieve",
     "licence", "license", "referral", "eligibility", "programme", "application", "documents", "support",
-    "account", "answer", "answers", "helpdesk", "helpline", "ticket",
+    "account", "answer", "answers", "helpdesk", "helpline", "ticket", "process",
 )
 CANONICAL_SPELLINGS = {term.casefold(): term for term in SPELLING_TERMS}
 KNOWN_TYPOS = {
     "vbydl": "VBYLD", "didnt": "did not", "quzi": "quiz", "qiuz": "quiz",
-    "refferal": "referral", "mybahrat": "MY Bharat",
+    "refferal": "referral", "mybahrat": "MY Bharat", "cant": "can't",
 }
 SPELLING_TOKENS = re.compile(r"https?://\S+|\w+(?:[./@-]\w+)*", re.I)
+PROTECTED_DOMAINS = {"digilocker", "mybharat", "pan", "aadhaar", "uan", "vbyld"}
+PROTECTED_QUERY_SPANS = re.compile(
+    r"""((?:\bhttps?://|\bwww\.)[^\s<>"']+|[\w.!#$%&'*+/=?^`{|}~-]+@[\w.-]+\.[a-z]{2,}"""
+    r"""|(?<!\w)(?:"[^"\n]+"|'[^'\n]+')(?!\w)"""
+    r"""|\b(?:(?:my bharat |profile |user )?id|username|(?:pan|uan|aadhaar|document|reference|ticket)(?:\s+(?:number|id|code))?)\s*[:=]\s*\S+"""
+    r"""|\b(?:my name is\s+|(?:full\s+)?name\s*[:=]\s*|(?:mr|mrs|ms|dr|shri|smt)\.\s+)"""
+    r"""[\w'’-]+(?:[ \t]+[\w'’-]+){0,3})""",
+    re.I,
+)
+JOINED_REGISTRATION = re.compile(r"\bregisterin(?=\s+my\s*bhar(?:a)?t\b)", re.I)
+
+
+def normalize_query_text(text):
+    return "".join(
+        part if index % 2 else re.sub(r"\s+", " ", part)
+        for index, part in enumerate(PROTECTED_QUERY_SPANS.split(text))
+    ).strip()
+
+
 DIGILOCKER_FAQ_ALIASES = {
     "1": ["What is DigiLocker?"],
     "9": ["How do I reset my password?", "How do I reset my DigiLocker password?", "How do I reset my Security PIN?"],
@@ -57,6 +76,7 @@ FAQ_PARAPHRASES = tuple((re.compile(pattern), replacement) for pattern, replacem
     (r"\b(?:signing[ -]up|registering)\b", "registering"),
     (r"\be-mail\b", "email"),
     (r"\bmybharat(?:\.gov\.in)?\b", "my bharat"),
+    (r"^my bharat registration (?:process|steps)$", "how do i register on my bharat"),
     (r"\bnational service scheme\b", "nss"),
     (r"\btake part in\b", "participate in"),
     (r"\bphotos?\b", lambda match: "images" if match[0].endswith("s") else "image"),
@@ -141,7 +161,9 @@ def correct_question_spelling(text, vocabularies=()):
     def replace(match):
         original = match[0]
         word = original.casefold()
-        if word in KNOWN_TYPOS:
+        if word in PROTECTED_DOMAINS:
+            return original
+        if word in KNOWN_TYPOS and (original.islower() or word in {"vbydl", "mybahrat"}):
             return KNOWN_TYPOS[word]
         if len(word) < 5 or not original.isalpha() or original.isupper():
             return original
@@ -150,9 +172,17 @@ def correct_question_spelling(text, vocabularies=()):
         candidates = [term for spelling, term in CANONICAL_SPELLINGS.items() if one_edit_apart(word, spelling)]
         if len(candidates) != 1:
             return original
-        return candidates[0]
+        candidate = candidates[0]
+        if candidate == "Bharat" and not re.search(r"\bmy\s+$", match.string[:match.start()], re.I):
+            return original
+        if original[0].isupper() and candidate not in {"DigiLocker", "Aadhaar", "Bharat"}:
+            return original
+        return candidate
 
-    return SPELLING_TOKENS.sub(replace, text)
+    return "".join(
+        part if index % 2 else SPELLING_TOKENS.sub(replace, JOINED_REGISTRATION.sub("register in", part))
+        for index, part in enumerate(PROTECTED_QUERY_SPANS.split(text))
+    )
 
 
 def normalize_question(text):
@@ -381,43 +411,51 @@ class KnowledgeStore:
         query = normalize(question)
         return any(normalize(prompt) == query for prompt in [row["prompt"], *row.get("aliases", [])])
 
-    def match_faq(self, *questions, contextual_query=None, allow_semantic=True):
+    def match_faq(self, *questions, contextual_query=None, allow_semantic=True, report_ambiguity=False):
+        ambiguous = {"match_type": "ambiguous"} if report_ambiguity else None
         indexes = ((self.faq_by_question, normalize_mybharat_question, True),
                    (self.faq_by_paraphrase, normalize_faq_paraphrase, False))
         for forms in (questions, (contextual_query,)):
-            for index, normalize, exact in indexes:
-                for question in filter(None, forms):
+            for question in filter(None, forms):
+                for index, normalize, exact in indexes:
                     matches = index.get(normalize(question), [])
                     if not matches:
                         continue
                     # Distinct answers for the same wording require clarification.
                     if len({row["completion"] for row in matches}) == 1:
                         return {**matches[0], "score": 1.0, "exact_match": exact}
-                    return None
+                    return ambiguous
         if not allow_semantic or not questions:
             return None
-        for question in dict.fromkeys(filter(None, reversed(questions))):
+        candidates = {}
+        for question in dict.fromkeys(filter(None, questions)):
             matches = self._spelling_candidates(question, indexes)
-            if matches:
-                if len(matches) == 1:
-                    return {**matches[0], "score": 1.0, "exact_match": False, "match_type": "spelling"}
-                return None
+            for row in matches:
+                candidates.setdefault(row["completion"], row)
+        if len(candidates) == 1:
+            return {**next(iter(candidates.values())), "score": 1.0, "exact_match": False, "match_type": "spelling"}
+        if candidates:
+            return ambiguous
         if self.faq_vectors is None:
             return None
-        match = self.match_semantic_faq(questions[-1])
+        match = self.match_semantic_faq(*questions)
         # Only a rewritten question can be compared by meaning. Appended chat context
         # would allow the earlier answer to dominate the user's latest request.
         if match is None and contextual_query and "\nContext:" not in contextual_query:
             match = self.match_semantic_faq(contextual_query)
             if match:
                 match["contextual_match"] = True
-        return match
+        return ambiguous if match and match.get("match_type") == "ambiguous" else match
 
     def _spelling_candidates(self, question, indexes):
         if faq_scope(question) is None:
             return []
         best_count = 3
         matched_answers = {}
+        protected = {
+            word for span in PROTECTED_QUERY_SPANS.finditer(question)
+            for word in re.findall(r"\w+", span[0].casefold())
+        }
         for index, normalize, _ in indexes:
             words = normalize(question).split()
             # Keep recognized words, numeric limits, punctuation, and identifiers intact.
@@ -425,6 +463,7 @@ class KnowledgeStore:
                 word for word in words
                 if len(word) >= 4 and word.isascii() and word.isalpha()
                 and word not in self.question_words and word not in ENGLISH_STOP_WORDS
+                and word not in protected and word not in PROTECTED_DOMAINS
             }
             if len(words) < 3 or not editable:
                 continue
@@ -446,12 +485,26 @@ class KnowledgeStore:
                     matched_answers.setdefault(record["completion"], record)
         return list(matched_answers.values())
 
-    def match_semantic_faq(self, question):
-        scope = faq_scope(question)
-        if scope is None:
+    def match_semantic_faq(self, *questions):
+        queries = [query for query in dict.fromkeys(normalize_mybharat_question(q) for q in questions if q)
+                   if faq_scope(query) is not None]
+        if not queries:
             return None
-        query = normalize_mybharat_question(question)
-        similarity = self.faq_vectors @ self.encoder.encode([query])[0]
+        vectors = self.encoder.encode(queries)
+        by_answer = {}
+        for query, vector in zip(queries, vectors):
+            ranked, match_type = self._rank_faq(query, self.faq_vectors @ vector)
+            for score, (_, row, _) in ranked:
+                answer = row["completion"]
+                if answer not in by_answer or score > by_answer[answer]["score"]:
+                    by_answer[answer] = {**row, "score": float(score), "exact_match": False, "match_type": match_type}
+        ranked = sorted(by_answer.values(), key=lambda row: row["score"], reverse=True)
+        if len(ranked) > 1 and ranked[0]["score"] - ranked[1]["score"] < FAQ_EQUIVALENCE_MARGIN:
+            return {"match_type": "ambiguous"}
+        return ranked[0] if ranked else None
+
+    def _rank_faq(self, query, similarity):
+        scope = faq_scope(query)
         shortlisted = []
         for i in np.argsort(-similarity):
             if similarity[i] < FAQ_CANDIDATE_FLOOR or len(shortlisted) == 12:
@@ -460,20 +513,14 @@ class KnowledgeStore:
             if candidate_scope == scope and compatible_question_intent(query, prompt):
                 shortlisted.append((prompt, record, float(similarity[i])))
         if not shortlisted:
-            return None
+            return [], None
         scores = self.faq_equivalence.scores(query, [prompt for prompt, _, _ in shortlisted])
         ranked = sorted(zip(scores, shortlisted), key=lambda hit: hit[0], reverse=True)
         match_type = "semantic"
         if ranked[0][0] < FAQ_EQUIVALENCE_FLOOR:
             ranked = self.answer_supported_faqs(query, ranked)
             match_type = "answer_supported"
-        if not ranked:
-            return None
-        score, (_, best, _) = ranked[0]
-        for other_score, (_, other, _) in ranked[1:]:
-            if other["completion"] != best["completion"] and score - other_score < FAQ_EQUIVALENCE_MARGIN:
-                return None
-        return {**best, "score": float(score), "exact_match": False, "match_type": match_type}
+        return ranked, match_type
 
     def answer_supported_faqs(self, question, ranked):
         if self.faq_evidence is None:
